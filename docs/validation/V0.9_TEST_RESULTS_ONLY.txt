@@ -1,0 +1,430 @@
+TAP version 13
+# Subtest: AC-01 schema version
+ok 1 - AC-01 schema version
+  ---
+  duration_ms: 8.19628
+  type: 'test'
+  ...
+# Subtest: AC-02 producer
+ok 2 - AC-02 producer
+  ---
+  duration_ms: 0.37001
+  type: 'test'
+  ...
+# Subtest: AC-03 subject preserved
+ok 3 - AC-03 subject preserved
+  ---
+  duration_ms: 0.244023
+  type: 'test'
+  ...
+# Subtest: AC-04 deterministic run id
+ok 4 - AC-04 deterministic run id
+  ---
+  duration_ms: 0.32962
+  type: 'test'
+  ...
+# Subtest: AC-05 source pattern unchanged
+ok 5 - AC-05 source pattern unchanged
+  ---
+  duration_ms: 0.213137
+  type: 'test'
+  ...
+# Subtest: AC-06 usable directional evidence
+ok 6 - AC-06 usable directional evidence
+  ---
+  duration_ms: 0.225655
+  type: 'test'
+  ...
+# Subtest: AC-07 support dominant positive mapping positive
+ok 7 - AC-07 support dominant positive mapping positive
+  ---
+  duration_ms: 0.143243
+  type: 'test'
+  ...
+# Subtest: AC-08 counterevidence negative
+ok 8 - AC-08 counterevidence negative
+  ---
+  duration_ms: 0.219476
+  type: 'test'
+  ...
+# Subtest: AC-09 negative mapping reverses
+ok 9 - AC-09 negative mapping reverses
+  ---
+  duration_ms: 0.983441
+  type: 'test'
+  ...
+# Subtest: AC-10 mixed retained
+ok 10 - AC-10 mixed retained
+  ---
+  duration_ms: 0.389119
+  type: 'test'
+  ...
+# Subtest: AC-11 insufficient retained
+ok 11 - AC-11 insufficient retained
+  ---
+  duration_ms: 0.192826
+  type: 'test'
+  ...
+# Subtest: AC-12 not observable retained
+ok 12 - AC-12 not observable retained
+  ---
+  duration_ms: 0.125968
+  type: 'test'
+  ...
+# Subtest: AC-13 missing pattern retained
+ok 13 - AC-13 missing pattern retained
+  ---
+  duration_ms: 0.110454
+  type: 'test'
+  ...
+# Subtest: AC-14 hypothesis mapping no numeric estimate
+ok 14 - AC-14 hypothesis mapping no numeric estimate
+  ---
+  duration_ms: 0.110815
+  type: 'test'
+  ...
+# Subtest: AC-15 hypothesis-only reference ships empty mappings
+ok 15 - AC-15 hypothesis-only reference ships empty mappings
+  ---
+  duration_ms: 0.101451
+  type: 'test'
+  ...
+# Subtest: AC-16 no hardcoded numeric equations in reference
+ok 16 - AC-16 no hardcoded numeric equations in reference
+  ---
+  duration_ms: 0.05426
+  type: 'test'
+  ...
+# Subtest: AC-17 numeric eq forbidden in hypothesis model
+ok 17 - AC-17 numeric eq forbidden in hypothesis model
+  ---
+  duration_ms: 0.153017
+  type: 'test'
+  ...
+# Subtest: AC-18 empirical numeric candidate computes
+ok 18 - AC-18 empirical numeric candidate computes
+  ---
+  duration_ms: 0.187699
+  type: 'test'
+  ...
+# Subtest: AC-19 numeric status provisional before held-out validation
+ok 19 - AC-19 numeric status provisional before held-out validation
+  ---
+  duration_ms: 0.125587
+  type: 'test'
+  ...
+# Subtest: AC-20 held-out validated model labels estimate accordingly
+ok 20 - AC-20 held-out validated model labels estimate accordingly
+  ---
+  duration_ms: 0.119578
+  type: 'test'
+  ...
+# Subtest: AC-21 insufficient numeric terms abstains
+ok 21 - AC-21 insufficient numeric terms abstains
+  ---
+  duration_ms: 0.123884
+  type: 'test'
+  ...
+# Subtest: AC-22 insufficient numeric has null value
+ok 22 - AC-22 insufficient numeric has null value
+  ---
+  duration_ms: 0.11483
+  type: 'test'
+  ...
+# Subtest: AC-23 provisional pattern records uncertainty
+ok 23 - AC-23 provisional pattern records uncertainty
+  ---
+  duration_ms: 0.204855
+  type: 'test'
+  ...
+# Subtest: AC-24 mixed pattern records uncertainty
+ok 24 - AC-24 mixed pattern records uncertainty
+  ---
+  duration_ms: 0.139597
+  type: 'test'
+  ...
+# Subtest: AC-25 no questionnaire at inference boundary
+ok 25 - AC-25 no questionnaire at inference boundary
+  ---
+  duration_ms: 0.194699
+  type: 'test'
+  ...
+# Subtest: AC-26 no self report at inference boundary
+ok 26 - AC-26 no self report at inference boundary
+  ---
+  duration_ms: 0.090354
+  type: 'test'
+  ...
+# Subtest: AC-27 no integration result at inference boundary
+ok 27 - AC-27 no integration result at inference boundary
+  ---
+  duration_ms: 0.076514
+  type: 'test'
+  ...
+# Subtest: AC-28 foreign subject patterns ignored
+ok 28 - AC-28 foreign subject patterns ignored
+  ---
+  duration_ms: 0.115832
+  type: 'test'
+  ...
+# Subtest: AC-29 focal general preferred over dyad
+ok 29 - AC-29 focal general preferred over dyad
+  ---
+  duration_ms: 0.439013
+  type: 'test'
+  ...
+# Subtest: AC-30 allowed scopes enforced
+ok 30 - AC-30 allowed scopes enforced
+  ---
+  duration_ms: 0.145245
+  type: 'test'
+  ...
+# Subtest: AC-31 evidence scope propagated
+ok 31 - AC-31 evidence scope propagated
+  ---
+  duration_ms: 0.561234
+  type: 'test'
+  ...
+# Subtest: AC-32 evidence stable id
+ok 32 - AC-32 evidence stable id
+  ---
+  duration_ms: 0.143683
+  type: 'test'
+  ...
+# Subtest: AC-33 estimate stable id
+ok 33 - AC-33 estimate stable id
+  ---
+  duration_ms: 0.129182
+  type: 'test'
+  ...
+# Subtest: AC-34 duplicate mapping id rejected
+ok 34 - AC-34 duplicate mapping id rejected
+  ---
+  duration_ms: 0.076063
+  type: 'test'
+  ...
+# Subtest: AC-35 numeric mapping requires empirical basis
+ok 35 - AC-35 numeric mapping requires empirical basis
+  ---
+  duration_ms: 0.069774
+  type: 'test'
+  ...
+# Subtest: AC-36 numeric equation requires study provenance
+ok 36 - AC-36 numeric equation requires study provenance
+  ---
+  duration_ms: 0.084105
+  type: 'test'
+  ...
+# Subtest: AC-37 invalid min terms rejected
+ok 37 - AC-37 invalid min terms rejected
+  ---
+  duration_ms: 0.069202
+  type: 'test'
+  ...
+# Subtest: AC-38 all five domains in reference
+ok 38 - AC-38 all five domains in reference
+  ---
+  duration_ms: 0.055944
+  type: 'test'
+  ...
+# Subtest: AC-39 each reference domain has three facets
+ok 39 - AC-39 each reference domain has three facets
+  ---
+  duration_ms: 0.061191
+  type: 'test'
+  ...
+# Subtest: AC-40 fifteen unique facets
+ok 40 - AC-40 fifteen unique facets
+  ---
+  duration_ms: 0.123634
+  type: 'test'
+  ...
+# Subtest: AC-41 heldout independent eligible
+ok 41 - AC-41 heldout independent eligible
+  ---
+  duration_ms: 0.117845
+  type: 'test'
+  ...
+# Subtest: AC-42 training role not heldout eligible
+ok 42 - AC-42 training role not heldout eligible
+  ---
+  duration_ms: 0.061231
+  type: 'test'
+  ...
+# Subtest: AC-43 study mismatch rejected
+ok 43 - AC-43 study mismatch rejected
+  ---
+  duration_ms: 0.055362
+  type: 'test'
+  ...
+# Subtest: AC-44 training contamination rejected
+ok 44 - AC-44 training contamination rejected
+  ---
+  duration_ms: 0.102482
+  type: 'test'
+  ...
+# Subtest: AC-45 tuning contamination rejected
+ok 45 - AC-45 tuning contamination rejected
+  ---
+  duration_ms: 0.07341
+  type: 'test'
+  ...
+# Subtest: AC-46 other generation exposure not contamination
+ok 46 - AC-46 other generation exposure not contamination
+  ---
+  duration_ms: 0.07428
+  type: 'test'
+  ...
+# Subtest: AC-47 prediction seen does not masquerade as training
+ok 47 - AC-47 prediction seen does not masquerade as training
+  ---
+  duration_ms: 0.059388
+  type: 'test'
+  ...
+# Subtest: AC-48 numeric output scale explicit
+ok 48 - AC-48 numeric output scale explicit
+  ---
+  duration_ms: 0.131755
+  type: 'test'
+  ...
+# Subtest: AC-49 raw support rate never renamed probability
+ok 49 - AC-49 raw support rate never renamed probability
+  ---
+  duration_ms: 0.125717
+  type: 'test'
+  ...
+# Subtest: AC-50 no personality diagnosis output
+ok 50 - AC-50 no personality diagnosis output
+  ---
+  duration_ms: 0.155671
+  type: 'test'
+  ...
+# Subtest: AC-51 no attachment output
+ok 51 - AC-51 no attachment output
+  ---
+  duration_ms: 0.120449
+  type: 'test'
+  ...
+# Subtest: AC-52 model status provenance preserved
+ok 52 - AC-52 model status provenance preserved
+  ---
+  duration_ms: 0.103233
+  type: 'test'
+  ...
+# Subtest: AC-53 equation training provenance does not enter inference input
+ok 53 - AC-53 equation training provenance does not enter inference input
+  ---
+  duration_ms: 0.170173
+  type: 'test'
+  ...
+# Subtest: AC-54 missing numeric term recorded
+ok 54 - AC-54 missing numeric term recorded
+  ---
+  duration_ms: 0.16154
+  type: 'test'
+  ...
+# Subtest: AC-55 unvalidated numeric estimate flagged
+ok 55 - AC-55 unvalidated numeric estimate flagged
+  ---
+  duration_ms: 0.235561
+  type: 'test'
+  ...
+# Subtest: AC-56 hypothesis-only empty reference yields no trait estimates
+ok 56 - AC-56 hypothesis-only empty reference yields no trait estimates
+  ---
+  duration_ms: 0.105426
+  type: 'test'
+  ...
+# Subtest: AC-57 hypothesis-only empty reference yields no evidence claims
+ok 57 - AC-57 hypothesis-only empty reference yields no evidence claims
+  ---
+  duration_ms: 0.090004
+  type: 'test'
+  ...
+# Subtest: AC-58 model has explicit sources
+ok 58 - AC-58 model has explicit sources
+  ---
+  duration_ms: 0.058227
+  type: 'test'
+  ...
+# Subtest: AC-59 facet target retains parent domain
+ok 59 - AC-59 facet target retains parent domain
+  ---
+  duration_ms: 0.094701
+  type: 'test'
+  ...
+# Subtest: AC-60 no master score field
+ok 60 - AC-60 no master score field
+  ---
+  duration_ms: 0.09392
+  type: 'test'
+  ...
+# Subtest: INV-01 source has no dependency on questionnaire
+ok 61 - INV-01 source has no dependency on questionnaire
+  ---
+  duration_ms: 0.847519
+  type: 'test'
+  ...
+# Subtest: INV-02 source has no dependency on self-report
+ok 62 - INV-02 source has no dependency on self-report
+  ---
+  duration_ms: 0.124014
+  type: 'test'
+  ...
+# Subtest: INV-03 source has no dependency on integration-engine
+ok 63 - INV-03 source has no dependency on integration-engine
+  ---
+  duration_ms: 0.132257
+  type: 'test'
+  ...
+# Subtest: INV-04 source has no dependency on whatsapp-parser
+ok 64 - INV-04 source has no dependency on whatsapp-parser
+  ---
+  duration_ms: 0.178205
+  type: 'test'
+  ...
+# Subtest: INV-05 source has no dependency on pragmatic-engine
+ok 65 - INV-05 source has no dependency on pragmatic-engine
+  ---
+  duration_ms: 0.099078
+  type: 'test'
+  ...
+# Subtest: INV-06 source does not import lower packages
+ok 66 - INV-06 source does not import lower packages
+  ---
+  duration_ms: 0.51158
+  type: 'test'
+  ...
+# Subtest: INV-07 hypothesis model cannot smuggle numeric eq
+ok 67 - INV-07 hypothesis model cannot smuggle numeric eq
+  ---
+  duration_ms: 0.630337
+  type: 'test'
+  ...
+# Subtest: INV-08 research hypothesis cannot be numeric scoring mapping
+ok 68 - INV-08 research hypothesis cannot be numeric scoring mapping
+  ---
+  duration_ms: 0.134791
+  type: 'test'
+  ...
+# Subtest: INV-09 heldout validated label comes only from model status
+ok 69 - INV-09 heldout validated label comes only from model status
+  ---
+  duration_ms: 7.165188
+  type: 'test'
+  ...
+# Subtest: INV-10 outputs contain no questionnaire payloads
+ok 70 - INV-10 outputs contain no questionnaire payloads
+  ---
+  duration_ms: 0.445342
+  type: 'test'
+  ...
+1..70
+# tests 70
+# suites 0
+# pass 70
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 103.5918

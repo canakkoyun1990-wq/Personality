@@ -1,0 +1,340 @@
+TAP version 13
+# Subtest: AM-01 canonical pilot analysis manifest validates
+ok 1 - AM-01 canonical pilot analysis manifest validates
+  ---
+  duration_ms: 2.234103
+  type: 'test'
+  ...
+# Subtest: AM-02 analysis manifest hash is deterministic
+ok 2 - AM-02 analysis manifest hash is deterministic
+  ---
+  duration_ms: 0.47894
+  type: 'test'
+  ...
+# Subtest: AM-03 exactly five primary domains are frozen
+ok 3 - AM-03 exactly five primary domains are frozen
+  ---
+  duration_ms: 0.154469
+  type: 'test'
+  ...
+# Subtest: AM-04 exactly fifteen BFI-2 facets are secondary
+ok 4 - AM-04 exactly fifteen BFI-2 facets are secondary
+  ---
+  duration_ms: 0.08775
+  type: 'test'
+  ...
+# Subtest: AM-05 primary metrics are Pearson r and MAE
+ok 5 - AM-05 primary metrics are Pearson r and MAE
+  ---
+  duration_ms: 0.151955
+  type: 'test'
+  ...
+# Subtest: AM-06 secondary metric set retains distribution and calibration checks
+ok 6 - AM-06 secondary metric set retains distribution and calibration checks
+  ---
+  duration_ms: 0.13445
+  type: 'test'
+  ...
+# Subtest: AM-07 high-low dichotomization is rejected
+ok 7 - AM-07 high-low dichotomization is rejected
+  ---
+  duration_ms: 0.213326
+  type: 'test'
+  ...
+# Subtest: AM-08 facet set cannot be silently shortened
+ok 8 - AM-08 facet set cannot be silently shortened
+  ---
+  duration_ms: 0.18868
+  type: 'test'
+  ...
+# Subtest: AM-09 outcome-based observation-window selection is rejected
+ok 9 - AM-09 outcome-based observation-window selection is rejected
+  ---
+  duration_ms: 0.285274
+  type: 'test'
+  ...
+# Subtest: AM-10 participant is the independent unit
+ok 10 - AM-10 participant is the independent unit
+  ---
+  duration_ms: 0.330781
+  type: 'test'
+  ...
+# Subtest: AM-11 dyads cannot be treated as independent resampling units
+ok 11 - AM-11 dyads cannot be treated as independent resampling units
+  ---
+  duration_ms: 0.172907
+  type: 'test'
+  ...
+# Subtest: AM-12 pilot model promotion is rejected
+ok 12 - AM-12 pilot model promotion is rejected
+  ---
+  duration_ms: 0.117855
+  type: 'test'
+  ...
+# Subtest: AM-13 pilot cannot quietly become predictive CV
+ok 13 - AM-13 pilot cannot quietly become predictive CV
+  ---
+  duration_ms: 0.115682
+  type: 'test'
+  ...
+# Subtest: AM-14 mean lexical and direct-LLM baselines are all retained
+ok 14 - AM-14 mean lexical and direct-LLM baselines are all retained
+  ---
+  duration_ms: 0.152466
+  type: 'test'
+  ...
+# Subtest: AM-15 Ridge and Elastic Net remain initial candidate families
+ok 15 - AM-15 Ridge and Elastic Net remain initial candidate families
+  ---
+  duration_ms: 0.113989
+  type: 'test'
+  ...
+# Subtest: AM-16 no deep-learning default can be switched on silently
+ok 16 - AM-16 no deep-learning default can be switched on silently
+  ---
+  duration_ms: 1.022727
+  type: 'test'
+  ...
+# Subtest: AM-17 risk-coverage evaluation is mandatory
+ok 17 - AM-17 risk-coverage evaluation is mandatory
+  ---
+  duration_ms: 0.122031
+  type: 'test'
+  ...
+# Subtest: AM-18 learned abstention thresholds are restricted to Dataset C inner CV
+ok 18 - AM-18 learned abstention thresholds are restricted to Dataset C inner CV
+  ---
+  duration_ms: 0.10133
+  type: 'test'
+  ...
+# Subtest: AM-19 validation promotion remains target-specific
+ok 19 - AM-19 validation promotion remains target-specific
+  ---
+  duration_ms: 0.094811
+  type: 'test'
+  ...
+# Subtest: AM-20 analysis provenance refs are mandatory
+ok 20 - AM-20 analysis provenance refs are mandatory
+  ---
+  duration_ms: 0.099898
+  type: 'test'
+  ...
+# Subtest: AM-21 pilot analysis manifest binds the frozen feature-set hash
+ok 21 - AM-21 pilot analysis manifest binds the frozen feature-set hash
+  ---
+  duration_ms: 0.080659
+  type: 'test'
+  ...
+# Subtest: AM-22 feature-set hash mismatch is rejected
+ok 22 - AM-22 feature-set hash mismatch is rejected
+  ---
+  duration_ms: 0.757334
+  type: 'test'
+  ...
+# Subtest: RC-01 canonical pilot bundle validates
+ok 23 - RC-01 canonical pilot bundle validates
+  ---
+  duration_ms: 1.770416
+  type: 'test'
+  ...
+# Subtest: RC-02 research bundle hash is deterministic
+ok 24 - RC-02 research bundle hash is deterministic
+  ---
+  duration_ms: 0.500652
+  type: 'test'
+  ...
+# Subtest: RC-03 study id is mandatory
+ok 25 - RC-03 study id is mandatory
+  ---
+  duration_ms: 0.247287
+  type: 'test'
+  ...
+# Subtest: RC-04 participant pseudonym is mandatory
+ok 26 - RC-04 participant pseudonym is mandatory
+  ---
+  duration_ms: 0.171254
+  type: 'test'
+  ...
+# Subtest: RC-05 consent provenance is mandatory
+ok 27 - RC-05 consent provenance is mandatory
+  ---
+  duration_ms: 0.902598
+  type: 'test'
+  ...
+# Subtest: RC-06 raw chat export is forbidden
+ok 28 - RC-06 raw chat export is forbidden
+  ---
+  duration_ms: 0.273937
+  type: 'test'
+  ...
+# Subtest: RC-07 pilot raw text cloud processing is forbidden
+ok 29 - RC-07 pilot raw text cloud processing is forbidden
+  ---
+  duration_ms: 0.166507
+  type: 'test'
+  ...
+# Subtest: RC-08 counterpart direct identifiers are forbidden
+ok 30 - RC-08 counterpart direct identifiers are forbidden
+  ---
+  duration_ms: 0.146657
+  type: 'test'
+  ...
+# Subtest: RC-09 unexpected raw message field is detected recursively
+ok 31 - RC-09 unexpected raw message field is detected recursively
+  ---
+  duration_ms: 0.370609
+  type: 'test'
+  ...
+# Subtest: RC-10 contact name field is detected recursively
+ok 32 - RC-10 contact name field is detected recursively
+  ---
+  duration_ms: 0.411671
+  type: 'test'
+  ...
+# Subtest: RC-11 focal subject must match participant
+ok 33 - RC-11 focal subject must match participant
+  ---
+  duration_ms: 0.207989
+  type: 'test'
+  ...
+# Subtest: RC-12 questionnaire subject must match participant
+ok 34 - RC-12 questionnaire subject must match participant
+  ---
+  duration_ms: 0.146467
+  type: 'test'
+  ...
+# Subtest: RC-13 observation-window policy is required
+ok 35 - RC-13 observation-window policy is required
+  ---
+  duration_ms: 0.14139
+  type: 'test'
+  ...
+# Subtest: RC-14 feature-set mismatch is rejected
+ok 36 - RC-14 feature-set mismatch is rejected
+  ---
+  duration_ms: 0.140909
+  type: 'test'
+  ...
+# Subtest: RC-15 all ten frozen patterns are enumerated
+ok 37 - RC-15 all ten frozen patterns are enumerated
+  ---
+  duration_ms: 0.056804
+  type: 'test'
+  ...
+# Subtest: RC-16 pilot retains unavailable patterns rather than dropping columns
+ok 38 - RC-16 pilot retains unavailable patterns rather than dropping columns
+  ---
+  duration_ms: 0.158605
+  type: 'test'
+  ...
+# Subtest: RC-17 duplicate pattern type is rejected
+ok 39 - RC-17 duplicate pattern type is rejected
+  ---
+  duration_ms: 0.153688
+  type: 'test'
+  ...
+# Subtest: RC-18 questionnaire definition hash is required
+ok 40 - RC-18 questionnaire definition hash is required
+  ---
+  duration_ms: 0.137114
+  type: 'test'
+  ...
+# Subtest: RC-19 questionnaire measurement role is required
+ok 41 - RC-19 questionnaire measurement role is required
+  ---
+  duration_ms: 0.131576
+  type: 'test'
+  ...
+# Subtest: RC-20 repository commit provenance is required
+ok 42 - RC-20 repository commit provenance is required
+  ---
+  duration_ms: 0.335908
+  type: 'test'
+  ...
+# Subtest: RC-21 split participant must match bundle
+ok 43 - RC-21 split participant must match bundle
+  ---
+  duration_ms: 0.179406
+  type: 'test'
+  ...
+# Subtest: RC-22 split study must match bundle
+ok 44 - RC-22 split study must match bundle
+  ---
+  duration_ms: 0.15501
+  type: 'test'
+  ...
+# Subtest: RC-23 same participant cannot cross dataset families
+ok 45 - RC-23 same participant cannot cross dataset families
+  ---
+  duration_ms: 0.182461
+  type: 'test'
+  ...
+# Subtest: RC-24 same participant cannot cross train and tune rows
+ok 46 - RC-24 same participant cannot cross train and tune rows
+  ---
+  duration_ms: 0.098256
+  type: 'test'
+  ...
+# Subtest: RC-25 different participants may occupy different split families
+ok 47 - RC-25 different participants may occupy different split families
+  ---
+  duration_ms: 0.165956
+  type: 'test'
+  ...
+# Subtest: RC-26 same participant may be assigned differently for a distinct model generation
+ok 48 - RC-26 same participant may be assigned differently for a distinct model generation
+  ---
+  duration_ms: 0.245124
+  type: 'test'
+  ...
+# Subtest: RC-27 split manifest hash is order-sensitive and deterministic
+ok 49 - RC-27 split manifest hash is order-sensitive and deterministic
+  ---
+  duration_ms: 0.224953
+  type: 'test'
+  ...
+# Subtest: RC-28 pattern contract matches manifest pattern list
+ok 50 - RC-28 pattern contract matches manifest pattern list
+  ---
+  duration_ms: 0.137194
+  type: 'test'
+  ...
+# Subtest: RC-29 raw-text guard does not reject required privacy flags
+ok 51 - RC-29 raw-text guard does not reject required privacy flags
+  ---
+  duration_ms: 0.142301
+  type: 'test'
+  ...
+# Subtest: RC-30 no self-report payload is part of canonical top-level bundle
+ok 52 - RC-30 no self-report payload is part of canonical top-level bundle
+  ---
+  duration_ms: 0.056594
+  type: 'test'
+  ...
+# Subtest: RC-31 pilot feature-set hash is frozen and non-empty
+ok 53 - RC-31 pilot feature-set hash is frozen and non-empty
+  ---
+  duration_ms: 0.256601
+  type: 'test'
+  ...
+# Subtest: RC-32 pilot feature descriptor retains focal-general support-rate semantics
+ok 54 - RC-32 pilot feature descriptor retains focal-general support-rate semantics
+  ---
+  duration_ms: 0.065026
+  type: 'test'
+  ...
+# Subtest: RC-33 pilot cannot silently switch feature-set version
+ok 55 - RC-33 pilot cannot silently switch feature-set version
+  ---
+  duration_ms: 0.122592
+  type: 'test'
+  ...
+1..55
+# tests 55
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 82.983917

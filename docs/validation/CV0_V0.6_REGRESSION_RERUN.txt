@@ -1,0 +1,430 @@
+TAP version 13
+# Subtest: BFI2-DE-01 registers a 60-item German BFI-2 reference
+ok 1 - BFI2-DE-01 registers a 60-item German BFI-2 reference
+  ---
+  duration_ms: 2.539547
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-02 exposes five domains and fifteen facets
+ok 2 - BFI2-DE-02 exposes five domains and fifteen facets
+  ---
+  duration_ms: 1.448969
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-03 item wording is not redistributed by the scoring reference
+ok 3 - BFI2-DE-03 item wording is not redistributed by the scoring reference
+  ---
+  duration_ms: 0.83604
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-04 domain scales each use twelve items
+ok 4 - BFI2-DE-04 domain scales each use twelve items
+  ---
+  duration_ms: 0.578748
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-05 facet scales each use four items
+ok 5 - BFI2-DE-05 facet scales each use four items
+  ---
+  duration_ms: 0.72833
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-06 exact extraversion key is retained
+ok 6 - BFI2-DE-06 exact extraversion key is retained
+  ---
+  duration_ms: 0.640169
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-07 exact openness key is retained
+ok 7 - BFI2-DE-07 exact openness key is retained
+  ---
+  duration_ms: 0.10766
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-08 sociability facet key is retained
+ok 8 - BFI2-DE-08 sociability facet key is retained
+  ---
+  duration_ms: 0.082753
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-09 negative emotionality key is retained
+ok 9 - BFI2-DE-09 negative emotionality key is retained
+  ---
+  duration_ms: 0.463337
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-10 reverse coding executes on the 1-5 scale
+ok 10 - BFI2-DE-10 reverse coding executes on the 1-5 scale
+  ---
+  duration_ms: 12.848656
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-11 scale output stays on the 1-5 metric via mean aggregation
+ok 11 - BFI2-DE-11 scale output stays on the 1-5 metric via mean aggregation
+  ---
+  duration_ms: 3.288888
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-12 conservative reference requires complete scale data
+ok 12 - BFI2-DE-12 conservative reference requires complete scale data
+  ---
+  duration_ms: 2.935304
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-13 research use is explicitly allowed
+ok 13 - BFI2-DE-13 research use is explicitly allowed
+  ---
+  duration_ms: 0.497398
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-14 commercial and redistribution use are not authorized
+ok 14 - BFI2-DE-14 commercial and redistribution use are not authorized
+  ---
+  duration_ms: 0.65424
+  type: 'test'
+  ...
+# Subtest: BFI2-DE-15 definition hash is deterministic
+ok 15 - BFI2-DE-15 definition hash is deterministic
+  ---
+  duration_ms: 0.707459
+  type: 'test'
+  ...
+# Subtest: AC-01 instrument and version are distinct
+ok 16 - AC-01 instrument and version are distinct
+  ---
+  duration_ms: 2.085984
+  type: 'test'
+  ...
+# Subtest: AC-02 definition hash is deterministic
+ok 17 - AC-02 definition hash is deterministic
+  ---
+  duration_ms: 1.055986
+  type: 'test'
+  ...
+# Subtest: AC-03 definition hash changes with scoring definition
+ok 18 - AC-03 definition hash changes with scoring definition
+  ---
+  duration_ms: 0.523336
+  type: 'test'
+  ...
+# Subtest: AC-04 item order is explicit and preserved
+ok 19 - AC-04 item order is explicit and preserved
+  ---
+  duration_ms: 1.407848
+  type: 'test'
+  ...
+# Subtest: AC-05 response options are explicit
+ok 20 - AC-05 response options are explicit
+  ---
+  duration_ms: 0.241969
+  type: 'test'
+  ...
+# Subtest: AC-06 response value outside allowed scale is rejected
+ok 21 - AC-06 response value outside allowed scale is rejected
+  ---
+  duration_ms: 10.067471
+  type: 'test'
+  ...
+# Subtest: AC-07 duplicate responses are rejected
+ok 22 - AC-07 duplicate responses are rejected
+  ---
+  duration_ms: 0.979733
+  type: 'test'
+  ...
+# Subtest: AC-08 unknown item responses are retained as issues not silently scored
+ok 23 - AC-08 unknown item responses are retained as issues not silently scored
+  ---
+  duration_ms: 1.897194
+  type: 'test'
+  ...
+# Subtest: AC-09 response provenance is first-class
+ok 24 - AC-09 response provenance is first-class
+  ---
+  duration_ms: 0.640079
+  type: 'test'
+  ...
+# Subtest: AC-10 reverse coding uses response-scale bounds
+ok 25 - AC-10 reverse coding uses response-scale bounds
+  ---
+  duration_ms: 0.726358
+  type: 'test'
+  ...
+# Subtest: AC-11 sum scoring follows declared rules
+ok 26 - AC-11 sum scoring follows declared rules
+  ---
+  duration_ms: 0.399032
+  type: 'test'
+  ...
+# Subtest: AC-12 mean scoring follows declared rules
+ok 27 - AC-12 mean scoring follows declared rules
+  ---
+  duration_ms: 0.367675
+  type: 'test'
+  ...
+# Subtest: AC-13 item weights are explicit
+ok 28 - AC-13 item weights are explicit
+  ---
+  duration_ms: 0.291683
+  type: 'test'
+  ...
+# Subtest: AC-14 scale hierarchy is generic
+ok 29 - AC-14 scale hierarchy is generic
+  ---
+  duration_ms: 0.171424
+  type: 'test'
+  ...
+# Subtest: AC-15 require-complete missing rule abstains for affected scale
+ok 30 - AC-15 require-complete missing rule abstains for affected scale
+  ---
+  duration_ms: 0.252595
+  type: 'test'
+  ...
+# Subtest: AC-16 minimum-answered mean rule scores only when declared
+ok 31 - AC-16 minimum-answered mean rule scores only when declared
+  ---
+  duration_ms: 0.288448
+  type: 'test'
+  ...
+# Subtest: AC-17 no silent imputation
+ok 32 - AC-17 no silent imputation
+  ---
+  duration_ms: 0.359994
+  type: 'test'
+  ...
+# Subtest: AC-18 empty completion status
+ok 33 - AC-18 empty completion status
+  ---
+  duration_ms: 0.206837
+  type: 'test'
+  ...
+# Subtest: AC-19 partial completion status
+ok 34 - AC-19 partial completion status
+  ---
+  duration_ms: 0.2222
+  type: 'test'
+  ...
+# Subtest: AC-20 complete completion status
+ok 35 - AC-20 complete completion status
+  ---
+  duration_ms: 0.496216
+  type: 'test'
+  ...
+# Subtest: AC-21 partial scorability is distinct from completion
+ok 36 - AC-21 partial scorability is distinct from completion
+  ---
+  duration_ms: 0.305142
+  type: 'test'
+  ...
+# Subtest: AC-22 response quality defaults to not assessed
+ok 37 - AC-22 response quality defaults to not assessed
+  ---
+  duration_ms: 0.315488
+  type: 'test'
+  ...
+# Subtest: AC-23 flagged response-quality assessment is preserved
+ok 38 - AC-23 flagged response-quality assessment is preserved
+  ---
+  duration_ms: 0.659168
+  type: 'test'
+  ...
+# Subtest: AC-24 passed declared checks are distinct from universal validity
+ok 39 - AC-24 passed declared checks are distinct from universal validity
+  ---
+  duration_ms: 0.454384
+  type: 'test'
+  ...
+# Subtest: AC-25 no reference set means no normative comparison
+ok 40 - AC-25 no reference set means no normative comparison
+  ---
+  duration_ms: 0.587882
+  type: 'test'
+  ...
+# Subtest: AC-26 compatible reference mean and SD can yield z-score
+ok 41 - AC-26 compatible reference mean and SD can yield z-score
+  ---
+  duration_ms: 0.462076
+  type: 'test'
+  ...
+# Subtest: AC-27 percentile tables are reference-bound
+ok 42 - AC-27 percentile tables are reference-bound
+  ---
+  duration_ms: 0.315017
+  type: 'test'
+  ...
+# Subtest: AC-28 incompatible reference set is not applied
+ok 43 - AC-28 incompatible reference set is not applied
+  ---
+  duration_ms: 0.278813
+  type: 'test'
+  ...
+# Subtest: AC-29 missing reference statistic remains missing
+ok 44 - AC-29 missing reference statistic remains missing
+  ---
+  duration_ms: 0.538048
+  type: 'test'
+  ...
+# Subtest: AC-30 raw/base and transformed item scores remain distinguishable
+ok 45 - AC-30 raw/base and transformed item scores remain distinguishable
+  ---
+  duration_ms: 0.251313
+  type: 'test'
+  ...
+# Subtest: AC-31 reference comparison has provenance edge
+ok 46 - AC-31 reference comparison has provenance edge
+  ---
+  duration_ms: 0.369037
+  type: 'test'
+  ...
+# Subtest: AC-32 public-domain license can explicitly allow commercial use
+ok 47 - AC-32 public-domain license can explicitly allow commercial use
+  ---
+  duration_ms: 0.462746
+  type: 'test'
+  ...
+# Subtest: AC-33 permission-required instrument can block commercial use
+ok 48 - AC-33 permission-required instrument can block commercial use
+  ---
+  duration_ms: 0.606219
+  type: 'test'
+  ...
+# Subtest: AC-34 IPIP reference exposes five independently scored domains
+ok 49 - AC-34 IPIP reference exposes five independently scored domains
+  ---
+  duration_ms: 0.357481
+  type: 'test'
+  ...
+# Subtest: AC-35 IPIP factor labels are preserved rather than silently renamed
+ok 50 - AC-35 IPIP factor labels are preserved rather than silently renamed
+  ---
+  duration_ms: 0.430959
+  type: 'test'
+  ...
+# Subtest: AC-36 IPIP reference reverse-coding key is executable
+ok 51 - AC-36 IPIP reference reverse-coding key is executable
+  ---
+  duration_ms: 1.58436
+  type: 'test'
+  ...
+# Subtest: AC-37 IPIP reference requires complete data per scale
+ok 52 - AC-37 IPIP reference requires complete data per scale
+  ---
+  duration_ms: 1.296182
+  type: 'test'
+  ...
+# Subtest: AC-38 independent measurement role is first-class
+ok 53 - AC-38 independent measurement role is first-class
+  ---
+  duration_ms: 0.217112
+  type: 'test'
+  ...
+# Subtest: AC-39 independent measurement cannot masquerade as research split
+ok 54 - AC-39 independent measurement cannot masquerade as research split
+  ---
+  duration_ms: 0.102342
+  type: 'test'
+  ...
+# Subtest: AC-40 calibration/training target requires study provenance
+ok 55 - AC-40 calibration/training target requires study provenance
+  ---
+  duration_ms: 0.177243
+  type: 'test'
+  ...
+# Subtest: AC-41 calibration role permits train/tune but not holdout split
+ok 56 - AC-41 calibration role permits train/tune but not holdout split
+  ---
+  duration_ms: 0.11457
+  type: 'test'
+  ...
+# Subtest: AC-42 held-out validation requires study provenance
+ok 57 - AC-42 held-out validation requires study provenance
+  ---
+  duration_ms: 0.06765
+  type: 'test'
+  ...
+# Subtest: AC-43 held-out role permits only validation/test/holdout splits
+ok 58 - AC-43 held-out role permits only validation/test/holdout splits
+  ---
+  duration_ms: 0.570947
+  type: 'test'
+  ...
+# Subtest: AC-44 training target cannot later be independent held-out criterion for same model generation
+ok 59 - AC-44 training target cannot later be independent held-out criterion for same model generation
+  ---
+  duration_ms: 0.270391
+  type: 'test'
+  ...
+# Subtest: AC-45 role can be held out for a distinct unexposed model generation
+ok 60 - AC-45 role can be held out for a distinct unexposed model generation
+  ---
+  duration_ms: 0.119638
+  type: 'test'
+  ...
+# Subtest: AC-46 cohort and model exposure are retained explicitly
+ok 61 - AC-46 cohort and model exposure are retained explicitly
+  ---
+  duration_ms: 0.268729
+  type: 'test'
+  ...
+# Subtest: AC-47 questionnaire results remain independent instrument scores
+ok 62 - AC-47 questionnaire results remain independent instrument scores
+  ---
+  duration_ms: 0.261317
+  type: 'test'
+  ...
+# Subtest: INV-01 identical input yields identical result and scoring IDs
+ok 63 - INV-01 identical input yields identical result and scoring IDs
+  ---
+  duration_ms: 10.408607
+  type: 'test'
+  ...
+# Subtest: INV-02 scoring does not mutate administration
+ok 64 - INV-02 scoring does not mutate administration
+  ---
+  duration_ms: 0.752637
+  type: 'test'
+  ...
+# Subtest: INV-03 registered instrument is isolated from later source mutation
+ok 65 - INV-03 registered instrument is isolated from later source mutation
+  ---
+  duration_ms: 0.399583
+  type: 'test'
+  ...
+# Subtest: INV-04 psychometrics package has no dependency on communication-analysis packages
+ok 66 - INV-04 psychometrics package has no dependency on communication-analysis packages
+  ---
+  duration_ms: 0.703874
+  type: 'test'
+  ...
+# Subtest: INV-05 V0.6 source contains no network imports
+ok 67 - INV-05 V0.6 source contains no network imports
+  ---
+  duration_ms: 1.785188
+  type: 'test'
+  ...
+# Subtest: INV-06 every item-score provenance edge targets an existing response
+ok 68 - INV-06 every item-score provenance edge targets an existing response
+  ---
+  duration_ms: 0.722381
+  type: 'test'
+  ...
+# Subtest: INV-07 every scale itemScoreId exists in result itemScores
+ok 69 - INV-07 every scale itemScoreId exists in result itemScores
+  ---
+  duration_ms: 0.52612
+  type: 'test'
+  ...
+# Subtest: INV-08 role assignment does not mutate existing use ledger
+ok 70 - INV-08 role assignment does not mutate existing use ledger
+  ---
+  duration_ms: 0.497057
+  type: 'test'
+  ...
+1..70
+# tests 70
+# suites 0
+# pass 70
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 124.461229

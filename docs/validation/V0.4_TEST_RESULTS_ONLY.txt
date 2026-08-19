@@ -1,0 +1,250 @@
+TAP version 13
+# Subtest: AC-01 event creation
+ok 1 - AC-01 event creation
+  ---
+  duration_ms: 5.228175
+  type: 'test'
+  ...
+# Subtest: AC-02 multi-label event
+ok 2 - AC-02 multi-label event
+  ---
+  duration_ms: 0.762602
+  type: 'test'
+  ...
+# Subtest: AC-03 event abstention
+ok 3 - AC-03 event abstention
+  ---
+  duration_ms: 0.737064
+  type: 'test'
+  ...
+# Subtest: AC-04 event is not InteractionEpisode
+ok 4 - AC-04 event is not InteractionEpisode
+  ---
+  duration_ms: 1.001933
+  type: 'test'
+  ...
+# Subtest: AC-05 event split
+ok 5 - AC-05 event split
+  ---
+  duration_ms: 1.226642
+  type: 'test'
+  ...
+# Subtest: AC-06 bounded event merge
+ok 6 - AC-06 bounded event merge
+  ---
+  duration_ms: 0.902717
+  type: 'test'
+  ...
+# Subtest: AC-07 cross-session merge default off
+ok 7 - AC-07 cross-session merge default off
+  ---
+  duration_ms: 0.592426
+  type: 'test'
+  ...
+# Subtest: AC-08 disagree not auto conflict
+ok 8 - AC-08 disagree not auto conflict
+  ---
+  duration_ms: 0.493058
+  type: 'test'
+  ...
+# Subtest: AC-09 apology not auto repair
+ok 9 - AC-09 apology not auto repair
+  ---
+  duration_ms: 1.080234
+  type: 'test'
+  ...
+# Subtest: AC-10 actor exists
+ok 10 - AC-10 actor exists
+  ---
+  duration_ms: 0.860587
+  type: 'test'
+  ...
+# Subtest: AC-11 target exists
+ok 11 - AC-11 target exists
+  ---
+  duration_ms: 0.976283
+  type: 'test'
+  ...
+# Subtest: AC-12 behavior belongs to event
+ok 12 - AC-12 behavior belongs to event
+  ---
+  duration_ms: 0.820205
+  type: 'test'
+  ...
+# Subtest: AC-13 concrete behavior
+ok 13 - AC-13 concrete behavior
+  ---
+  duration_ms: 0.49944
+  type: 'test'
+  ...
+# Subtest: AC-14 pattern boundary
+ok 14 - AC-14 pattern boundary
+  ---
+  duration_ms: 0.39946
+  type: 'test'
+  ...
+# Subtest: AC-15 psych boundary
+ok 15 - AC-15 psych boundary
+  ---
+  duration_ms: 0.282417
+  type: 'test'
+  ...
+# Subtest: AC-16 opportunity creation
+ok 16 - AC-16 opportunity creation
+  ---
+  duration_ms: 0.336778
+  type: 'test'
+  ...
+# Subtest: AC-17 opportunity uncertainty
+ok 17 - AC-17 opportunity uncertainty
+  ---
+  duration_ms: 0.875846
+  type: 'test'
+  ...
+# Subtest: AC-18 no_observed requires present
+ok 18 - AC-18 no_observed requires present
+  ---
+  duration_ms: 0.298635
+  type: 'test'
+  ...
+# Subtest: AC-19 missing label creates no negative evidence
+ok 19 - AC-19 missing label creates no negative evidence
+  ---
+  duration_ms: 0.622813
+  type: 'test'
+  ...
+# Subtest: AC-20 observed opportunity links behavior
+ok 20 - AC-20 observed opportunity links behavior
+  ---
+  duration_ms: 0.305503
+  type: 'test'
+  ...
+# Subtest: AC-21 scope referenced everywhere
+ok 21 - AC-21 scope referenced everywhere
+  ---
+  duration_ms: 0.419496
+  type: 'test'
+  ...
+# Subtest: AC-22 no numeric relationship coverage
+ok 22 - AC-22 no numeric relationship coverage
+  ---
+  duration_ms: 0.619396
+  type: 'test'
+  ...
+# Subtest: AC-23 blindness
+ok 23 - AC-23 blindness
+  ---
+  duration_ms: 0.141555
+  type: 'test'
+  ...
+# Subtest: AC-24 relationship type not required
+ok 24 - AC-24 relationship type not required
+  ---
+  duration_ms: 0.866005
+  type: 'test'
+  ...
+# Subtest: AC-25 relationshipId nullable
+ok 25 - AC-25 relationshipId nullable
+  ---
+  duration_ms: 0.770248
+  type: 'test'
+  ...
+# Subtest: AC-26 cloud guard
+ok 26 - AC-26 cloud guard
+  ---
+  duration_ms: 0.364219
+  type: 'test'
+  ...
+# Subtest: AC-27 model support not probability
+ok 27 - AC-27 model support not probability
+  ---
+  duration_ms: 0.801792
+  type: 'test'
+  ...
+# Subtest: AC-28 provenance
+ok 28 - AC-28 provenance
+  ---
+  duration_ms: 0.624068
+  type: 'test'
+  ...
+# Subtest: AC-29 event evidence path
+ok 29 - AC-29 event evidence path
+  ---
+  duration_ms: 1.214547
+  type: 'test'
+  ...
+# Subtest: AC-30 observation evidence path
+ok 30 - AC-30 observation evidence path
+  ---
+  duration_ms: 0.62722
+  type: 'test'
+  ...
+# Subtest: AC-31 opportunity evidence path
+ok 31 - AC-31 opportunity evidence path
+  ---
+  duration_ms: 0.635876
+  type: 'test'
+  ...
+# Subtest: AC-32 deterministic stub
+ok 32 - AC-32 deterministic stub
+  ---
+  duration_ms: 0.932302
+  type: 'test'
+  ...
+# Subtest: AC-33 config sensitive
+ok 33 - AC-33 config sensitive
+  ---
+  duration_ms: 0.822715
+  type: 'test'
+  ...
+# Subtest: AC-34 group support
+ok 34 - AC-34 group support
+  ---
+  duration_ms: 0.579846
+  type: 'test'
+  ...
+# Subtest: AC-35 multi-target behavior
+ok 35 - AC-35 multi-target behavior
+  ---
+  duration_ms: 0.641167
+  type: 'test'
+  ...
+# Subtest: AC-36 no causal partner claim
+ok 36 - AC-36 no causal partner claim
+  ---
+  duration_ms: 0.418812
+  type: 'test'
+  ...
+# Subtest: AC-37 blind-first human annotation
+ok 37 - AC-37 blind-first human annotation
+  ---
+  duration_ms: 0.307582
+  type: 'test'
+  ...
+# Subtest: AC-38 correction overlay
+ok 38 - AC-38 correction overlay
+  ---
+  duration_ms: 0.587483
+  type: 'test'
+  ...
+# Subtest: AC-39 multi-label F1
+ok 39 - AC-39 multi-label F1
+  ---
+  duration_ms: 0.19062
+  type: 'test'
+  ...
+# Subtest: AC-40 target set F1
+ok 40 - AC-40 target set F1
+  ---
+  duration_ms: 0.086291
+  type: 'test'
+  ...
+1..40
+# tests 40
+# suites 0
+# pass 40
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 105.260998

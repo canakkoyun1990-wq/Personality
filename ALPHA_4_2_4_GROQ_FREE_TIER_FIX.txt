@@ -1,0 +1,24 @@
+Alpha.4.2.4 — Groq Free-Tier Self-Pilot Hotfix
+
+Purpose
+- Fixes Groq 413 errors caused by requests exceeding the Free Plan 8K tokens/minute envelope.
+- Keeps GPT-OSS 120B as the remote quality-baseline model.
+- Reuses a previously completed matching remote V0.3 artifact when retrying after a V0.4 failure, avoiding unnecessary repeat quota usage.
+
+Runtime changes
+- Remote V0.3 batch size: 8 -> 2.
+- Remote V0.4 model input: max 40 -> 6 turns.
+- Remote V0.4 batch size: 4 -> 1.
+- Groq max completion budget reduced from 12,000 to 1,200 (V0.3) / 1,800 (V0.4).
+- 429 retry behavior remains enabled.
+- 413 errors now identify the free-tier token-envelope problem explicitly.
+
+Install
+1. Stop the Local Alpha server.
+2. Copy the CONTENTS of this folder into the existing Alpha folder that contains START_LOCAL_ALPHA.cmd.
+3. Replace existing files when Windows asks.
+4. Restart START_LOCAL_ALPHA.cmd.
+5. Re-enter the Groq API key (it is intentionally memory-only), confirm remote consent, select GPT-OSS 120B, and run analysis once.
+
+Expected retry behavior
+- If the immediately previous Groq run completed V0.3 but failed in V0.4, the new run reuses the matching completed V0.3 artifact and proceeds to V0.4 with smaller free-tier-safe chunks.

@@ -1,0 +1,41 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { researchBundleHash, splitManifestHash, validateParticipantSplitAssignments, validateResearchBundle, PILOT_FEATURE_SET_HASH, PILOT_FEATURE_SET_DESCRIPTOR, PILOT_PATTERN_TYPES } from '../dist/index.js';
+import { bundle, patterns } from './helpers.mjs';
+
+const codes=(b)=>validateResearchBundle(b).map(x=>x.code);
+
+test('RC-01 canonical pilot bundle validates',()=>assert.deepEqual(validateResearchBundle(bundle()),[]));
+test('RC-02 research bundle hash is deterministic',()=>assert.equal(researchBundleHash(bundle()),researchBundleHash(bundle())));
+test('RC-03 study id is mandatory',()=>{const b=bundle();b.study={...b.study,studyId:''};assert.ok(codes(b).includes('STUDY_ID_REQUIRED'))});
+test('RC-04 participant pseudonym is mandatory',()=>{const b=bundle();b.participant={...b.participant,researchParticipantId:''};assert.ok(codes(b).includes('PARTICIPANT_PSEUDONYM_REQUIRED'))});
+test('RC-05 consent provenance is mandatory',()=>{const b=bundle();b.participant={...b.participant,consentVersion:''};assert.ok(codes(b).includes('CONSENT_PROVENANCE_REQUIRED'))});
+test('RC-06 raw chat export is forbidden',()=>{const b=bundle();b.privacy={...b.privacy,rawChatExported:true};assert.ok(codes(b).includes('RAW_CHAT_EXPORT_FORBIDDEN'))});
+test('RC-07 pilot raw text cloud processing is forbidden',()=>{const b=bundle();b.privacy={...b.privacy,rawTextCloudProcessing:true};assert.ok(codes(b).includes('RAW_TEXT_CLOUD_PROCESSING_FORBIDDEN'))});
+test('RC-08 counterpart direct identifiers are forbidden',()=>{const b=bundle();b.privacy={...b.privacy,counterpartDirectIdentifiersExported:true};assert.ok(codes(b).includes('COUNTERPART_IDENTIFIER_EXPORT_FORBIDDEN'))});
+test('RC-09 unexpected raw message field is detected recursively',()=>{const b=bundle();b.communication={...b.communication,rawMessageText:'secret'};assert.ok(codes(b).includes('FORBIDDEN_CENTRAL_FIELD'))});
+test('RC-10 contact name field is detected recursively',()=>{const b=bundle();b.participant={...b.participant,contactName:'Alice'};assert.ok(codes(b).includes('FORBIDDEN_CENTRAL_FIELD'))});
+test('RC-11 focal subject must match participant',()=>{const b=bundle();b.communication={...b.communication,focalSubjectResearchId:'other'};assert.ok(codes(b).includes('SUBJECT_ID_MISMATCH'))});
+test('RC-12 questionnaire subject must match participant',()=>{const b=bundle();b.questionnaire={...b.questionnaire,subjectResearchId:'other'};assert.ok(codes(b).includes('SUBJECT_ID_MISMATCH'))});
+test('RC-13 observation-window policy is required',()=>{const b=bundle();b.communication={...b.communication,observationWindow:{from:'',to:'',policyId:''}};assert.ok(codes(b).includes('OBSERVATION_WINDOW_REQUIRED'))});
+test('RC-14 feature-set mismatch is rejected',()=>{const b=bundle();b.processing={...b.processing,featureSetVersion:'0.2'};assert.ok(codes(b).includes('FEATURE_SET_MISMATCH'))});
+test('RC-15 all ten frozen patterns are enumerated',()=>assert.equal(PILOT_PATTERN_TYPES.length,10));
+test('RC-16 pilot retains unavailable patterns rather than dropping columns',()=>{const b=bundle();b.communication={...b.communication,focalGeneralPatterns:b.communication.focalGeneralPatterns.slice(1)};assert.ok(codes(b).includes('PATTERN_SET_INCOMPLETE'))});
+test('RC-17 duplicate pattern type is rejected',()=>{const b=bundle();b.communication={...b.communication,focalGeneralPatterns:[...b.communication.focalGeneralPatterns,b.communication.focalGeneralPatterns[0]]};assert.ok(codes(b).includes('DUPLICATE_PATTERN_TYPE'))});
+test('RC-18 questionnaire definition hash is required',()=>{const b=bundle();b.questionnaire={...b.questionnaire,definitionHash:''};assert.ok(codes(b).includes('QUESTIONNAIRE_PROVENANCE_REQUIRED'))});
+test('RC-19 questionnaire measurement role is required',()=>{const b=bundle();b.questionnaire={...b.questionnaire,measurementRole:''};assert.ok(codes(b).includes('MEASUREMENT_ROLE_REQUIRED'))});
+test('RC-20 repository commit provenance is required',()=>{const b=bundle();b.processing={...b.processing,repositoryCommit:''};assert.ok(codes(b).includes('PROCESSING_PROVENANCE_REQUIRED'))});
+test('RC-21 split participant must match bundle',()=>{const b=bundle();b.split={studyId:b.study.studyId,modelGenerationId:null,researchParticipantId:'other',dataset:'P',split:'pilot',assignmentSeed:null,assignmentManifestHash:'h'};assert.ok(codes(b).includes('SPLIT_PARTICIPANT_MISMATCH'))});
+test('RC-22 split study must match bundle',()=>{const b=bundle();b.split={studyId:'other',modelGenerationId:null,researchParticipantId:'rp-001',dataset:'P',split:'pilot',assignmentSeed:null,assignmentManifestHash:'h'};assert.ok(codes(b).includes('SPLIT_STUDY_MISMATCH'))});
+test('RC-23 same participant cannot cross dataset families',()=>{const a={studyId:'s',modelGenerationId:'g',researchParticipantId:'p',dataset:'C',split:'train',assignmentSeed:null,assignmentManifestHash:'h'};const x={...a,dataset:'H',split:'held_out_test'};assert.ok(validateParticipantSplitAssignments([a,x]).some(i=>i.code==='PARTICIPANT_SPLIT_LEAKAGE'))});
+test('RC-24 same participant cannot cross train and tune rows',()=>{const a={studyId:'s',modelGenerationId:'g',researchParticipantId:'p',dataset:'C',split:'train',assignmentSeed:null,assignmentManifestHash:'h'};const x={...a,split:'tune'};assert.ok(validateParticipantSplitAssignments([a,x]).some(i=>i.code==='PARTICIPANT_SPLIT_LEAKAGE'))});
+test('RC-25 different participants may occupy different split families',()=>{const a={studyId:'s',modelGenerationId:'g',researchParticipantId:'p1',dataset:'C',split:'train',assignmentSeed:null,assignmentManifestHash:'h'};const x={...a,researchParticipantId:'p2',dataset:'H',split:'held_out_test'};assert.deepEqual(validateParticipantSplitAssignments([a,x]),[])});
+test('RC-26 same participant may be assigned differently for a distinct model generation',()=>{const a={studyId:'s',modelGenerationId:'g1',researchParticipantId:'p',dataset:'C',split:'train',assignmentSeed:null,assignmentManifestHash:'h'};const x={...a,modelGenerationId:'g2',dataset:'H',split:'held_out_test'};assert.deepEqual(validateParticipantSplitAssignments([a,x]),[])});
+test('RC-27 split manifest hash is order-sensitive and deterministic',()=>{const a=[{p:'a'},{p:'b'}];assert.equal(splitManifestHash(a),splitManifestHash(a));assert.notEqual(splitManifestHash(a),splitManifestHash([...a].reverse()))});
+test('RC-28 pattern contract matches manifest pattern list',()=>assert.deepEqual([...PILOT_PATTERN_TYPES],patterns));
+test('RC-29 raw-text guard does not reject required privacy flags',()=>assert.equal(codes(bundle()).includes('FORBIDDEN_CENTRAL_FIELD'),false));
+test('RC-30 no self-report payload is part of canonical top-level bundle',()=>assert.equal('selfReport' in bundle(),false));
+
+test('RC-31 pilot feature-set hash is frozen and non-empty',()=>assert.match(PILOT_FEATURE_SET_HASH,/^[a-f0-9]{64}$/));
+test('RC-32 pilot feature descriptor retains focal-general support-rate semantics',()=>{assert.equal(PILOT_FEATURE_SET_DESCRIPTOR.primaryScope,'focal_general');assert.equal(PILOT_FEATURE_SET_DESCRIPTOR.primaryValue,'support_rate')});
+test('RC-33 pilot cannot silently switch feature-set version',()=>{const b=bundle();b.study={...b.study,featureSetVersion:'0.2'};b.processing={...b.processing,featureSetVersion:'0.2'};assert.ok(codes(b).includes('FEATURE_SET_MISMATCH'))});

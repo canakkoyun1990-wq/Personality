@@ -1,0 +1,432 @@
+$ tsc -p packages/integration-engine/tsconfig.build.json
+$ node --test packages/integration-engine/test/*.test.mjs
+TAP version 13
+# Subtest: AC-01 integration plan has deterministic hash
+ok 1 - AC-01 integration plan has deterministic hash
+  ---
+  duration_ms: 7.229503
+  type: 'test'
+  ...
+# Subtest: AC-02 identical plan yields identical hash
+ok 2 - AC-02 identical plan yields identical hash
+  ---
+  duration_ms: 0.251965
+  type: 'test'
+  ...
+# Subtest: AC-03 changed definition changes plan hash
+ok 3 - AC-03 changed definition changes plan hash
+  ---
+  duration_ms: 0.205476
+  type: 'test'
+  ...
+# Subtest: AC-04 duplicate construct ids rejected
+ok 4 - AC-04 duplicate construct ids rejected
+  ---
+  duration_ms: 0.331152
+  type: 'test'
+  ...
+# Subtest: AC-05 empty construct id rejected
+ok 5 - AC-05 empty construct id rejected
+  ---
+  duration_ms: 0.169592
+  type: 'test'
+  ...
+# Subtest: AC-06 direct communication questionnaire bridge rejected
+ok 6 - AC-06 direct communication questionnaire bridge rejected
+  ---
+  duration_ms: 0.190252
+  type: 'test'
+  ...
+# Subtest: AC-07 v0.8 channel pair type has no communication_questionnaire runtime path
+ok 7 - AC-07 v0.8 channel pair type has no communication_questionnaire runtime path
+  ---
+  duration_ms: 0.089623
+  type: 'test'
+  ...
+# Subtest: AC-08 invalid questionnaire neutral band rejected
+ok 8 - AC-08 invalid questionnaire neutral band rejected
+  ---
+  duration_ms: 0.216752
+  type: 'test'
+  ...
+# Subtest: AC-09 questionnaire subject mismatch rejected
+ok 9 - AC-09 questionnaire subject mismatch rejected
+  ---
+  duration_ms: 1.123971
+  type: 'test'
+  ...
+# Subtest: AC-10 self-report subject mismatch rejected
+ok 10 - AC-10 self-report subject mismatch rejected
+  ---
+  duration_ms: 0.419884
+  type: 'test'
+  ...
+# Subtest: AC-11 pattern focal subject mismatch rejected
+ok 11 - AC-11 pattern focal subject mismatch rejected
+  ---
+  duration_ms: 0.204544
+  type: 'test'
+  ...
+# Subtest: AC-12 empty channels allowed
+ok 12 - AC-12 empty channels allowed
+  ---
+  duration_ms: 0.737315
+  type: 'test'
+  ...
+# Subtest: AC-13 support-dominant plus asserted yields agreement
+ok 13 - AC-13 support-dominant plus asserted yields agreement
+  ---
+  duration_ms: 0.765828
+  type: 'test'
+  ...
+# Subtest: AC-14 counterevidence-dominant plus denied yields agreement
+ok 14 - AC-14 counterevidence-dominant plus denied yields agreement
+  ---
+  duration_ms: 0.375488
+  type: 'test'
+  ...
+# Subtest: AC-15 support-dominant plus denied yields discrepancy
+ok 15 - AC-15 support-dominant plus denied yields discrepancy
+  ---
+  duration_ms: 0.758998
+  type: 'test'
+  ...
+# Subtest: AC-16 counterevidence-dominant plus asserted yields discrepancy
+ok 16 - AC-16 counterevidence-dominant plus asserted yields discrepancy
+  ---
+  duration_ms: 0.744246
+  type: 'test'
+  ...
+# Subtest: AC-17 mixed pattern yields partial agreement
+ok 17 - AC-17 mixed pattern yields partial agreement
+  ---
+  duration_ms: 0.293957
+  type: 'test'
+  ...
+# Subtest: AC-18 ambivalent claim yields partial agreement
+ok 18 - AC-18 ambivalent claim yields partial agreement
+  ---
+  duration_ms: 0.231664
+  type: 'test'
+  ...
+# Subtest: AC-19 unclear claim is not comparable
+ok 19 - AC-19 unclear claim is not comparable
+  ---
+  duration_ms: 0.265826
+  type: 'test'
+  ...
+# Subtest: AC-20 insufficient pattern is not comparable when still observable
+ok 20 - AC-20 insufficient pattern is not comparable when still observable
+  ---
+  duration_ms: 0.41064
+  type: 'test'
+  ...
+# Subtest: AC-21 not-observable pattern yields insufficient observability
+ok 21 - AC-21 not-observable pattern yields insufficient observability
+  ---
+  duration_ms: 0.333526
+  type: 'test'
+  ...
+# Subtest: AC-22 exact pattern anchor recorded
+ok 22 - AC-22 exact pattern anchor recorded
+  ---
+  duration_ms: 0.287687
+  type: 'test'
+  ...
+# Subtest: AC-23 anchor does not force agreement direction
+ok 23 - AC-23 anchor does not force agreement direction
+  ---
+  duration_ms: 0.374206
+  type: 'test'
+  ...
+# Subtest: AC-24 wrong construct tag yields no eligible pair
+ok 24 - AC-24 wrong construct tag yields no eligible pair
+  ---
+  duration_ms: 0.233998
+  type: 'test'
+  ...
+# Subtest: AC-25 disallowed claim type not compared
+ok 25 - AC-25 disallowed claim type not compared
+  ---
+  duration_ms: 0.305224
+  type: 'test'
+  ...
+# Subtest: AC-26 dyad-specific matching scope yields context-specific agreement
+ok 26 - AC-26 dyad-specific matching scope yields context-specific agreement
+  ---
+  duration_ms: 0.278804
+  type: 'test'
+  ...
+# Subtest: AC-27 relationship-type matching scope yields context-specific agreement
+ok 27 - AC-27 relationship-type matching scope yields context-specific agreement
+  ---
+  duration_ms: 0.241759
+  type: 'test'
+  ...
+# Subtest: AC-28 disjoint relationship scopes are not comparable
+ok 28 - AC-28 disjoint relationship scopes are not comparable
+  ---
+  duration_ms: 0.256271
+  type: 'test'
+  ...
+# Subtest: AC-29 disjoint bounded temporal scopes are not comparable
+ok 29 - AC-29 disjoint bounded temporal scopes are not comparable
+  ---
+  duration_ms: 0.551139
+  type: 'test'
+  ...
+# Subtest: AC-30 partial temporal overlap retained
+ok 30 - AC-30 partial temporal overlap retained
+  ---
+  duration_ms: 0.304792
+  type: 'test'
+  ...
+# Subtest: AC-31 future expectation not treated as current pattern agreement
+ok 31 - AC-31 future expectation not treated as current pattern agreement
+  ---
+  duration_ms: 0.559381
+  type: 'test'
+  ...
+# Subtest: AC-32 questionnaire scale without interpretation rule is not comparable
+ok 32 - AC-32 questionnaire scale without interpretation rule is not comparable
+  ---
+  duration_ms: 0.561394
+  type: 'test'
+  ...
+# Subtest: AC-33 positive z produces positive questionnaire direction
+ok 33 - AC-33 positive z produces positive questionnaire direction
+  ---
+  duration_ms: 0.264313
+  type: 'test'
+  ...
+# Subtest: AC-34 negative z produces negative questionnaire direction
+ok 34 - AC-34 negative z produces negative questionnaire direction
+  ---
+  duration_ms: 0.229021
+  type: 'test'
+  ...
+# Subtest: AC-35 z within neutral band produces mixed direction
+ok 35 - AC-35 z within neutral band produces mixed direction
+  ---
+  duration_ms: 0.211084
+  type: 'test'
+  ...
+# Subtest: AC-36 higherRepresents negative inverts direction
+ok 36 - AC-36 higherRepresents negative inverts direction
+  ---
+  duration_ms: 0.345864
+  type: 'test'
+  ...
+# Subtest: AC-37 missing reference comparison is not comparable
+ok 37 - AC-37 missing reference comparison is not comparable
+  ---
+  duration_ms: 0.243281
+  type: 'test'
+  ...
+# Subtest: AC-38 wrong reference set is not comparable
+ok 38 - AC-38 wrong reference set is not comparable
+  ---
+  duration_ms: 0.2623
+  type: 'test'
+  ...
+# Subtest: AC-39 unscored questionnaire scale is not comparable
+ok 39 - AC-39 unscored questionnaire scale is not comparable
+  ---
+  duration_ms: 0.323211
+  type: 'test'
+  ...
+# Subtest: AC-40 positive questionnaire direction plus asserted claim yields agreement
+ok 40 - AC-40 positive questionnaire direction plus asserted claim yields agreement
+  ---
+  duration_ms: 0.334127
+  type: 'test'
+  ...
+# Subtest: AC-41 positive questionnaire direction plus denied claim yields discrepancy
+ok 41 - AC-41 positive questionnaire direction plus denied claim yields discrepancy
+  ---
+  duration_ms: 0.292855
+  type: 'test'
+  ...
+# Subtest: AC-42 questionnaire self-report comparison does not import communication patterns
+ok 42 - AC-42 questionnaire self-report comparison does not import communication patterns
+  ---
+  duration_ms: 0.315258
+  type: 'test'
+  ...
+# Subtest: AC-43 planned pair without left source yields missing evidence
+ok 43 - AC-43 planned pair without left source yields missing evidence
+  ---
+  duration_ms: 0.186147
+  type: 'test'
+  ...
+# Subtest: AC-44 planned pair without right source yields missing evidence
+ok 44 - AC-44 planned pair without right source yields missing evidence
+  ---
+  duration_ms: 0.279766
+  type: 'test'
+  ...
+# Subtest: AC-45 missing evidence is not discrepancy
+ok 45 - AC-45 missing evidence is not discrepancy
+  ---
+  duration_ms: 0.196162
+  type: 'test'
+  ...
+# Subtest: AC-46 observability claim can contextualize pattern id
+ok 46 - AC-46 observability claim can contextualize pattern id
+  ---
+  duration_ms: 0.771036
+  type: 'test'
+  ...
+# Subtest: AC-47 coverage context does not mutate pattern evidence scope
+ok 47 - AC-47 coverage context does not mutate pattern evidence scope
+  ---
+  duration_ms: 2.013783
+  type: 'test'
+  ...
+# Subtest: AC-48 no numeric coverage score is generated
+ok 48 - AC-48 no numeric coverage score is generated
+  ---
+  duration_ms: 0.230833
+  type: 'test'
+  ...
+# Subtest: AC-49 held-out validation without study id rejected
+ok 49 - AC-49 held-out validation without study id rejected
+  ---
+  duration_ms: 0.146898
+  type: 'test'
+  ...
+# Subtest: AC-50 held-out validation without model generation rejected
+ok 50 - AC-50 held-out validation without model generation rejected
+  ---
+  duration_ms: 0.123694
+  type: 'test'
+  ...
+# Subtest: AC-51 held-out validation without held-out use rejected
+ok 51 - AC-51 held-out validation without held-out use rejected
+  ---
+  duration_ms: 0.158225
+  type: 'test'
+  ...
+# Subtest: AC-52 training exposure for same generation is contaminated
+ok 52 - AC-52 training exposure for same generation is contaminated
+  ---
+  duration_ms: 0.236521
+  type: 'test'
+  ...
+# Subtest: AC-53 valid held-out use is independent
+ok 53 - AC-53 valid held-out use is independent
+  ---
+  duration_ms: 0.2286
+  type: 'test'
+  ...
+# Subtest: AC-54 integration run deterministic
+ok 54 - AC-54 integration run deterministic
+  ---
+  duration_ms: 0.349049
+  type: 'test'
+  ...
+# Subtest: AC-55 comparison ids stable for identical input
+ok 55 - AC-55 comparison ids stable for identical input
+  ---
+  duration_ms: 0.244473
+  type: 'test'
+  ...
+# Subtest: AC-56 source evidence refs remain channel typed
+ok 56 - AC-56 source evidence refs remain channel typed
+  ---
+  duration_ms: 0.18837
+  type: 'test'
+  ...
+# Subtest: AC-57 evidence edges point to source ids
+ok 57 - AC-57 evidence edges point to source ids
+  ---
+  duration_ms: 0.172947
+  type: 'test'
+  ...
+# Subtest: AC-58 construct summary has relation counts and no score
+ok 58 - AC-58 construct summary has relation counts and no score
+  ---
+  duration_ms: 0.205946
+  type: 'test'
+  ...
+# Subtest: AC-59 mixed agreement and discrepancy yields overall mixed
+ok 59 - AC-59 mixed agreement and discrepancy yields overall mixed
+  ---
+  duration_ms: 0.235551
+  type: 'test'
+  ...
+# Subtest: AC-60 only agreement/context-specific agreement yields convergent
+ok 60 - AC-60 only agreement/context-specific agreement yields convergent
+  ---
+  duration_ms: 0.299214
+  type: 'test'
+  ...
+# Subtest: INV-01 source inputs remain structurally unchanged
+ok 61 - INV-01 source inputs remain structurally unchanged
+  ---
+  duration_ms: 9.31961
+  type: 'test'
+  ...
+# Subtest: INV-02 result exposes no trait or consensus score fields
+ok 62 - INV-02 result exposes no trait or consensus score fields
+  ---
+  duration_ms: 0.473904
+  type: 'test'
+  ...
+# Subtest: INV-03 package source imports no V0.9 or trait model
+ok 63 - INV-03 package source imports no V0.9 or trait model
+  ---
+  duration_ms: 0.909652
+  type: 'test'
+  ...
+# Subtest: INV-04 construct definition has no fuzzy or embedding mapping method
+ok 64 - INV-04 construct definition has no fuzzy or embedding mapping method
+  ---
+  duration_ms: 0.158916
+  type: 'test'
+  ...
+# Subtest: INV-05 self-report statement text does not change projection
+ok 65 - INV-05 self-report statement text does not change projection
+  ---
+  duration_ms: 1.50773
+  type: 'test'
+  ...
+# Subtest: INV-06 pattern supportRate does not create a new threshold classification
+ok 66 - INV-06 pattern supportRate does not create a new threshold classification
+  ---
+  duration_ms: 1.046215
+  type: 'test'
+  ...
+# Subtest: INV-07 questionnaire raw score without reference interpretation stays unknown
+ok 67 - INV-07 questionnaire raw score without reference interpretation stays unknown
+  ---
+  duration_ms: 0.806699
+  type: 'test'
+  ...
+# Subtest: INV-08 no communication-questionnaire comparison can be emitted
+ok 68 - INV-08 no communication-questionnaire comparison can be emitted
+  ---
+  duration_ms: 0.460184
+  type: 'test'
+  ...
+# Subtest: INV-09 comparison communication/self-report source ids exist in input
+ok 69 - INV-09 comparison communication/self-report source ids exist in input
+  ---
+  duration_ms: 0.853208
+  type: 'test'
+  ...
+# Subtest: INV-10 plan change changes run and comparison ids
+ok 70 - INV-10 plan change changes run and comparison ids
+  ---
+  duration_ms: 1.121616
+  type: 'test'
+  ...
+1..70
+# tests 70
+# suites 0
+# pass 70
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 102.277763

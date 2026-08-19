@@ -1,0 +1,8 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
+import { inferBigFiveFromPatterns } from '../dist/index.js'; import {input,model,equation,mapping} from './helpers.mjs';
+for (const [n,key] of [['INV-01','questionnaire'],['INV-02','self-report'],['INV-03','integration-engine'],['INV-04','whatsapp-parser'],['INV-05','pragmatic-engine']]) test(`${n} source has no dependency on ${key}`,()=>{const pkg=fs.readFileSync(new URL('../package.json',import.meta.url),'utf8');assert.equal(pkg.includes(`@pbm/${key}`),false)});
+test('INV-06 source does not import lower packages',()=>{const src=fs.readdirSync(new URL('../src',import.meta.url)).filter(x=>x.endsWith('.ts')).map(x=>fs.readFileSync(new URL(`../src/${x}`,import.meta.url),'utf8')).join('\n');assert.equal(src.includes("from '@pbm/"),false)});
+test('INV-07 hypothesis model cannot smuggle numeric eq',()=>assert.throws(()=>inferBigFiveFromPatterns(input({model:model({numericEquations:[equation()]})}))));
+test('INV-08 research hypothesis cannot be numeric scoring mapping',()=>assert.throws(()=>inferBigFiveFromPatterns(input({model:model({directionalMappings:[mapping({eligibleForNumericScoring:true})]})}))));
+test('INV-09 heldout validated label cannot come from model status alone',()=>{const m=model({status:'held_out_validated',numericEquations:[equation()]});assert.notEqual(inferBigFiveFromPatterns(input({model:m})).estimates[0].status,'held_out_validated_estimate')});
+test('INV-10 outputs contain no questionnaire payloads',()=>{const r=inferBigFiveFromPatterns(input());assert.equal(JSON.stringify(r).includes('questionnaireResultId'),false)});

@@ -1,0 +1,27 @@
+{
+  "name": "personal-behavioral-model",
+  "version": "1.0.0-alpha.4.2.6.1",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@11.7.0",
+  "engines": {
+    "node": ">=24 <25",
+    "pnpm": ">=11 <12"
+  },
+  "scripts": {
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "test:run": "pnpm -r test:run",
+    "lint": "biome check .",
+    "format": "biome format --write .",
+    "check": "pnpm build && pnpm typecheck && pnpm lint && pnpm test:run",
+    "alpha": "pnpm --filter @pbm/local-alpha... build && pnpm --filter @pbm/local-alpha start"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.5.8",
+    "typescript": "^5.9.0",
+    "vitest": "^4.1.0",
+    "@types/node": "^24.0.0"
+  }
+}

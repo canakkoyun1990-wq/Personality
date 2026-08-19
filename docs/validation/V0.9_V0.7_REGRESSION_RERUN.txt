@@ -1,0 +1,340 @@
+TAP version 13
+# Subtest: AC-01 captures raw self-report without changing text
+ok 1 - AC-01 captures raw self-report without changing text
+  ---
+  duration_ms: 2.647514
+  type: 'test'
+  ...
+# Subtest: AC-02 source channel is self_report on result
+ok 2 - AC-02 source channel is self_report on result
+  ---
+  duration_ms: 0.815882
+  type: 'test'
+  ...
+# Subtest: AC-03 empty text is rejected
+ok 3 - AC-03 empty text is rejected
+  ---
+  duration_ms: 0.479723
+  type: 'test'
+  ...
+# Subtest: AC-04 missing subject is rejected
+ok 4 - AC-04 missing subject is rejected
+  ---
+  duration_ms: 0.118956
+  type: 'test'
+  ...
+# Subtest: AC-05 invalid capture timestamp is rejected
+ok 5 - AC-05 invalid capture timestamp is rejected
+  ---
+  duration_ms: 0.10762
+  type: 'test'
+  ...
+# Subtest: AC-06 capture time may be unknown
+ok 6 - AC-06 capture time may be unknown
+  ---
+  duration_ms: 0.129662
+  type: 'test'
+  ...
+# Subtest: AC-07 spontaneous entry does not require prompt provenance
+ok 7 - AC-07 spontaneous entry does not require prompt provenance
+  ---
+  duration_ms: 0.119508
+  type: 'test'
+  ...
+# Subtest: AC-08 prompted entry records prompt provenance warning when missing
+ok 8 - AC-08 prompted entry records prompt provenance warning when missing
+  ---
+  duration_ms: 0.452773
+  type: 'test'
+  ...
+# Subtest: AC-09 prompt text is preserved
+ok 9 - AC-09 prompt text is preserved
+  ---
+  duration_ms: 0.356079
+  type: 'test'
+  ...
+# Subtest: AC-10 entry content hash is deterministic
+ok 10 - AC-10 entry content hash is deterministic
+  ---
+  duration_ms: 0.599421
+  type: 'test'
+  ...
+# Subtest: AC-11 changed raw text changes content hash
+ok 11 - AC-11 changed raw text changes content hash
+  ---
+  duration_ms: 0.227478
+  type: 'test'
+  ...
+# Subtest: AC-12 supersession is explicit and old entry remains independent
+ok 12 - AC-12 supersession is explicit and old entry remains independent
+  ---
+  duration_ms: 0.158977
+  type: 'test'
+  ...
+# Subtest: AC-13 supports self_description claim
+ok 13 - AC-13 supports self_description claim
+  ---
+  duration_ms: 0.225225
+  type: 'test'
+  ...
+# Subtest: AC-14 supports felt_experience claim
+ok 14 - AC-14 supports felt_experience claim
+  ---
+  duration_ms: 1.383426
+  type: 'test'
+  ...
+# Subtest: AC-15 supports behavioral_tendency claim
+ok 15 - AC-15 supports behavioral_tendency claim
+  ---
+  duration_ms: 0.199256
+  type: 'test'
+  ...
+# Subtest: AC-16 supports context_difference claim
+ok 16 - AC-16 supports context_difference claim
+  ---
+  duration_ms: 0.352093
+  type: 'test'
+  ...
+# Subtest: AC-17 supports event_interpretation claim
+ok 17 - AC-17 supports event_interpretation claim
+  ---
+  duration_ms: 0.373906
+  type: 'test'
+  ...
+# Subtest: AC-18 supports representativeness_feedback claim
+ok 18 - AC-18 supports representativeness_feedback claim
+  ---
+  duration_ms: 0.622896
+  type: 'test'
+  ...
+# Subtest: AC-19 supports observability_context claim
+ok 19 - AC-19 supports observability_context claim
+  ---
+  duration_ms: 0.287372
+  type: 'test'
+  ...
+# Subtest: AC-20 supports factual_context without treating it as verified fact
+ok 20 - AC-20 supports factual_context without treating it as verified fact
+  ---
+  duration_ms: 0.244383
+  type: 'test'
+  ...
+# Subtest: AC-21 habitual and current temporal scopes remain distinct
+ok 21 - AC-21 habitual and current temporal scopes remain distinct
+  ---
+  duration_ms: 0.96207
+  type: 'test'
+  ...
+# Subtest: AC-22 bounded retrospective period is preserved
+ok 22 - AC-22 bounded retrospective period is preserved
+  ---
+  duration_ms: 0.33701
+  type: 'test'
+  ...
+# Subtest: AC-23 invalid bounded period is rejected
+ok 23 - AC-23 invalid bounded period is rejected
+  ---
+  duration_ms: 0.283371
+  type: 'test'
+  ...
+# Subtest: AC-24 unspecified temporal scope is valid abstention
+ok 24 - AC-24 unspecified temporal scope is valid abstention
+  ---
+  duration_ms: 0.235389
+  type: 'test'
+  ...
+# Subtest: AC-25 context scope preserves relationship type and situation tags
+ok 25 - AC-25 context scope preserves relationship type and situation tags
+  ---
+  duration_ms: 0.245875
+  type: 'test'
+  ...
+# Subtest: AC-26 stance preserves tentativeness instead of converting to confidence probability
+ok 26 - AC-26 stance preserves tentativeness instead of converting to confidence probability
+  ---
+  duration_ms: 0.220508
+  type: 'test'
+  ...
+# Subtest: AC-27 ambivalence is representable
+ok 27 - AC-27 ambivalence is representable
+  ---
+  duration_ms: 0.21509
+  type: 'test'
+  ...
+# Subtest: AC-28 denial is representable
+ok 28 - AC-28 denial is representable
+  ---
+  duration_ms: 0.24889
+  type: 'test'
+  ...
+# Subtest: AC-29 uncalibrated model support is not rewritten as probability
+ok 29 - AC-29 uncalibrated model support is not rewritten as probability
+  ---
+  duration_ms: 0.2624
+  type: 'test'
+  ...
+# Subtest: AC-30 calibrated model support requires calibration reference
+ok 30 - AC-30 calibrated model support requires calibration reference
+  ---
+  duration_ms: 0.374997
+  type: 'test'
+  ...
+# Subtest: AC-31 pattern feedback requires explicit pattern anchor
+ok 31 - AC-31 pattern feedback requires explicit pattern anchor
+  ---
+  duration_ms: 0.183183
+  type: 'test'
+  ...
+# Subtest: AC-32 pattern feedback can anchor by id without importing pattern content
+ok 32 - AC-32 pattern feedback can anchor by id without importing pattern content
+  ---
+  duration_ms: 0.260637
+  type: 'test'
+  ...
+# Subtest: AC-33 event feedback requires explicit communication anchor
+ok 33 - AC-33 event feedback requires explicit communication anchor
+  ---
+  duration_ms: 0.21589
+  type: 'test'
+  ...
+# Subtest: AC-34 event feedback can anchor to event id
+ok 34 - AC-34 event feedback can anchor to event id
+  ---
+  duration_ms: 0.310642
+  type: 'test'
+  ...
+# Subtest: AC-35 multiple claims from one entry are preserved
+ok 35 - AC-35 multiple claims from one entry are preserved
+  ---
+  duration_ms: 0.230953
+  type: 'test'
+  ...
+# Subtest: AC-36 duplicate structured claims are de-duplicated with warning
+ok 36 - AC-36 duplicate structured claims are de-duplicated with warning
+  ---
+  duration_ms: 0.213597
+  type: 'test'
+  ...
+# Subtest: AC-37 derived claim points back to immutable raw entry
+ok 37 - AC-37 derived claim points back to immutable raw entry
+  ---
+  duration_ms: 0.266716
+  type: 'test'
+  ...
+# Subtest: AC-38 communication anchor is provenance only, not comparison result
+ok 38 - AC-38 communication anchor is provenance only, not comparison result
+  ---
+  duration_ms: 0.214098
+  type: 'test'
+  ...
+# Subtest: AC-39 extraction method is explicit
+ok 39 - AC-39 extraction method is explicit
+  ---
+  duration_ms: 0.259335
+  type: 'test'
+  ...
+# Subtest: AC-40 model provenance can be stored without model dependency
+ok 40 - AC-40 model provenance can be stored without model dependency
+  ---
+  duration_ms: 0.191214
+  type: 'test'
+  ...
+# Subtest: AC-41 extraction context allowlist excludes questionnaire and communication content
+ok 41 - AC-41 extraction context allowlist excludes questionnaire and communication content
+  ---
+  duration_ms: 0.168139
+  type: 'test'
+  ...
+# Subtest: AC-42 construct tags remain descriptive metadata, not trait scores
+ok 42 - AC-42 construct tags remain descriptive metadata, not trait scores
+  ---
+  duration_ms: 0.18159
+  type: 'test'
+  ...
+# Subtest: AC-43 no questionnaire score field exists on result
+ok 43 - AC-43 no questionnaire score field exists on result
+  ---
+  duration_ms: 0.182381
+  type: 'test'
+  ...
+# Subtest: AC-44 no communication pattern mutation field exists on result
+ok 44 - AC-44 no communication pattern mutation field exists on result
+  ---
+  duration_ms: 0.844485
+  type: 'test'
+  ...
+# Subtest: AC-45 contradictory reports can coexist without adjudication
+ok 45 - AC-45 contradictory reports can coexist without adjudication
+  ---
+  duration_ms: 0.365433
+  type: 'test'
+  ...
+# Subtest: INV-01 identical input yields identical capture and derived IDs
+ok 46 - INV-01 identical input yields identical capture and derived IDs
+  ---
+  duration_ms: 2.393317
+  type: 'test'
+  ...
+# Subtest: INV-02 capture does not mutate input
+ok 47 - INV-02 capture does not mutate input
+  ---
+  duration_ms: 0.220267
+  type: 'test'
+  ...
+# Subtest: INV-03 structuring does not mutate entry or claim inputs
+ok 48 - INV-03 structuring does not mutate entry or claim inputs
+  ---
+  duration_ms: 0.461386
+  type: 'test'
+  ...
+# Subtest: INV-04 self-report package has no dependency on communication or psychometrics packages
+ok 49 - INV-04 self-report package has no dependency on communication or psychometrics packages
+  ---
+  duration_ms: 0.334207
+  type: 'test'
+  ...
+# Subtest: INV-05 V0.7 source contains no network imports
+ok 50 - INV-05 V0.7 source contains no network imports
+  ---
+  duration_ms: 0.422939
+  type: 'test'
+  ...
+# Subtest: INV-06 raw text is present in result and never replaced by structured claim text
+ok 51 - INV-06 raw text is present in result and never replaced by structured claim text
+  ---
+  duration_ms: 0.373846
+  type: 'test'
+  ...
+# Subtest: INV-07 every claim has a derived_from edge to the raw entry
+ok 52 - INV-07 every claim has a derived_from edge to the raw entry
+  ---
+  duration_ms: 0.540774
+  type: 'test'
+  ...
+# Subtest: INV-08 explicit anchor IDs are preserved but no external object payload is stored
+ok 53 - INV-08 explicit anchor IDs are preserved but no external object payload is stored
+  ---
+  duration_ms: 0.51146
+  type: 'test'
+  ...
+# Subtest: INV-09 superseding self-report never mutates prior entry
+ok 54 - INV-09 superseding self-report never mutates prior entry
+  ---
+  duration_ms: 0.440795
+  type: 'test'
+  ...
+# Subtest: INV-10 V0.7 produces no agreement/discrepancy classification
+ok 55 - INV-10 V0.7 produces no agreement/discrepancy classification
+  ---
+  duration_ms: 0.620753
+  type: 'test'
+  ...
+1..55
+# tests 55
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 111.852326

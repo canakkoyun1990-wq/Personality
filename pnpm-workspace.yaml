@@ -1,0 +1,6 @@
+packages:
+  - "packages/*"
+  - "packages/model-adapters/*"
+  - "apps/*"
+
+minimumReleaseAge: 1440

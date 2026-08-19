@@ -1,0 +1,450 @@
+<!doctype html>
+<html lang="de" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Personal Model — Local Alpha</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-row">
+          <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div>
+            <div class="brand-name">Personal Model</div>
+            <div class="alpha-label">LOCAL ALPHA</div>
+          </div>
+        </div>
+
+        <nav class="nav" aria-label="Hauptnavigation">
+          <button class="nav-item active" data-route="home"><span class="nav-glyph">⌂</span>Home</button>
+          <button class="nav-item" data-route="import"><span class="nav-glyph">↥</span>Import</button>
+          <button class="nav-item" data-route="analysis"><span class="nav-glyph">◌</span>Analysis<span class="soon live">α3</span></button>
+          <div class="nav-separator"></div>
+          <button class="nav-item locked" data-route="relationships"><span class="nav-glyph">◎</span>Relationships<span class="soon">α5</span></button>
+          <button class="nav-item" data-route="patterns"><span class="nav-glyph">∿</span>Patterns<span class="soon live">α4</span></button>
+          <button class="nav-item" data-route="evidence"><span class="nav-glyph">⌁</span>Evidence<span class="soon live">α4</span></button>
+          <button class="nav-item locked" data-route="timeline"><span class="nav-glyph">↝</span>Timeline<span class="soon">α5</span></button>
+          <div class="nav-separator"></div>
+          <button class="nav-item locked" data-route="questionnaire"><span class="nav-glyph">◫</span>Questionnaire<span class="soon">α6</span></button>
+          <button class="nav-item locked" data-route="self-report"><span class="nav-glyph">✎</span>Self-report<span class="soon">α6</span></button>
+          <button class="nav-item locked" data-route="integration"><span class="nav-glyph">⋈</span>Integration<span class="soon">α6</span></button>
+          <button class="nav-item locked" data-route="big-five"><span class="nav-glyph">◇</span>Big Five<span class="soon">α6</span></button>
+        </nav>
+
+        <div class="sidebar-foot">
+          <div class="privacy-chip"><span class="status-dot"></span>Local only</div>
+          <button id="theme-toggle" class="icon-button" aria-label="Theme wechseln">◐</button>
+        </div>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <div>
+            <div id="eyebrow" class="eyebrow">YOUR PERSONAL MODEL</div>
+            <h1 id="page-title">Home</h1>
+          </div>
+          <div class="topbar-actions">
+            <div class="runtime-badge"><span class="status-dot"></span><span id="runtime-state">local runtime</span></div>
+            <button class="primary compact" data-route-target="import">Import chat</button>
+          </div>
+        </header>
+
+        <section id="view-home" class="view active" aria-labelledby="page-title">
+          <div id="home-empty" class="hero-card">
+            <div class="hero-copy">
+              <div class="kicker">BEHAVIOR, WITH RECEIPTS</div>
+              <h2>Build a model you can inspect.</h2>
+              <p>
+                Import your own WhatsApp history locally. The app keeps observation, interpretation and
+                uncertainty separate — and every future pattern is meant to resolve back to its evidence.
+              </p>
+              <div class="hero-actions">
+                <button class="primary" data-route-target="import">Import first chat</button>
+                <span class="microcopy">No cloud upload. No Big-Five guesswork.</span>
+              </div>
+            </div>
+            <div class="evidence-stack" aria-hidden="true">
+              <div class="stack-card muted-card"><span>Original messages</span><b>source</b></div>
+              <div class="stack-line"></div>
+              <div class="stack-card"><span>Behavior evidence</span><b>observed</b></div>
+              <div class="stack-line"></div>
+              <div class="stack-card accent-card"><span>Pattern</span><b>explainable</b></div>
+            </div>
+          </div>
+
+          <div id="project-overview" class="hidden">
+            <div class="metric-grid">
+              <article class="metric-card"><span>Chats</span><strong id="metric-chats">0</strong><small>locally stored</small></article>
+              <article class="metric-card"><span>Messages</span><strong id="metric-messages">0</strong><small>canonical records</small></article>
+              <article class="metric-card"><span>Observed span</span><strong id="metric-span">—</strong><small id="metric-span-detail">insufficient timestamps</small></article>
+              <article class="metric-card"><span>Analysis</span><strong id="metric-analysis">Ready</strong><small id="metric-analysis-detail">V0.2 structure available</small></article>
+            </div>
+            <div class="section-heading">
+              <div><div class="kicker">LOCAL PROJECTS</div><h2>Your model workspace</h2></div>
+              <button class="secondary" data-route-target="import">Add chat</button>
+            </div>
+            <div id="project-list" class="project-list"></div>
+          </div>
+
+          <div class="principles-strip">
+            <div><span class="principle-mark">01</span><b>Evidence before interpretation</b><small>Higher claims stay traceable.</small></div>
+            <div><span class="principle-mark">02</span><b>Uncertainty is information</b><small>Unknown is a valid result.</small></div>
+            <div><span class="principle-mark">03</span><b>Context stays visible</b><small>Person, relationship and time remain separate.</small></div>
+          </div>
+        </section>
+
+        <section id="view-import" class="view" aria-labelledby="page-title">
+          <div class="import-layout">
+            <div class="import-main">
+              <div class="section-heading import-heading">
+                <div>
+                  <div class="kicker">WHATSAPP TXT · V0.1</div>
+                  <h2>Bring in one real conversation.</h2>
+                  <p>Only the local process receives the file. Parsing is deterministic and does not call a model.</p>
+                </div>
+              </div>
+
+              <div id="drop-zone" class="drop-zone" tabindex="0" role="button" aria-label="WhatsApp TXT auswählen">
+                <input id="file-input" type="file" accept=".txt,text/plain" hidden />
+                <div class="drop-icon">↥</div>
+                <strong>Drop WhatsApp export here</strong>
+                <span>or click to choose a <code>.txt</code> file</span>
+                <small>The original file stays on this computer.</small>
+              </div>
+
+              <div id="parse-progress" class="parse-progress hidden">
+                <div class="progress-orbit"><span></span></div>
+                <div><strong>Reconstructing the chat</strong><span>V0.1 parser is preserving source order and provenance…</span></div>
+              </div>
+
+              <div id="import-workbench" class="hidden">
+                <div class="file-banner">
+                  <div class="file-icon">TXT</div>
+                  <div class="file-meta"><strong id="file-name">—</strong><span id="file-meta">—</span></div>
+                  <span id="parse-status" class="pill">—</span>
+                  <button id="replace-file" class="text-button">Replace</button>
+                </div>
+
+                <div id="date-warning" class="callout warning hidden">
+                  <div><strong>Date order is ambiguous.</strong><span>The parser refused to guess. Choose the format that matches this export.</span></div>
+                  <select id="date-order" aria-label="Datumsreihenfolge">
+                    <option value="auto">Auto</option>
+                    <option value="DMY">Day / Month / Year</option>
+                    <option value="MDY">Month / Day / Year</option>
+                    <option value="YMD">Year / Month / Day</option>
+                  </select>
+                </div>
+
+                <div class="workbench-section">
+                  <div class="step-label"><span>1</span><div><b>Who are you?</b><small>Select your identity inside this export.</small></div></div>
+                  <div id="participant-grid" class="participant-grid"></div>
+                </div>
+
+                <div class="workbench-section two-col-fields">
+                  <label class="field">
+                    <span>Relationship</span>
+                    <select id="relationship-type">
+                      <option value="">Choose…</option>
+                      <option value="friend">Friend</option>
+                      <option value="romantic">Romantic</option>
+                      <option value="family">Family</option>
+                      <option value="professional">Professional</option>
+                      <option value="other">Other</option>
+                    </select>
+                    <small>Stored as explicit context; not fed backward into blind communication inference.</small>
+                  </label>
+                  <label class="field">
+                    <span>Project</span>
+                    <select id="project-target">
+                      <option value="new">Create new project</option>
+                    </select>
+                    <input id="project-title" type="text" value="My Personal Model" maxlength="80" />
+                    <small id="project-help">Create one local workspace, then add more chats to the same model.</small>
+                  </label>
+                </div>
+
+                <div class="summary-panel">
+                  <div class="summary-head">
+                    <div><div class="kicker">IMPORT SUMMARY</div><h3>What the parser reconstructed</h3></div>
+                    <span id="format-badge" class="outline-badge">—</span>
+                  </div>
+                  <div class="summary-stats">
+                    <div><strong id="sum-messages">—</strong><span>messages</span></div>
+                    <div><strong id="sum-participants">—</strong><span>participants</span></div>
+                    <div><strong id="sum-period">—</strong><span>observed period</span></div>
+                    <div><strong id="sum-issues">—</strong><span>parse issues</span></div>
+                  </div>
+                  <div id="issue-list" class="issue-list hidden"></div>
+                </div>
+
+                <div class="save-row">
+                  <div class="local-note"><span class="status-dot"></span><div><b>Local persistence</b><small>Source + parsed artifact are stored under the local alpha data directory.</small></div></div>
+                  <button id="save-import" class="primary" disabled>Save to personal model</button>
+                </div>
+              </div>
+            </div>
+
+            <aside class="import-aside">
+              <div class="aside-card">
+                <div class="kicker">THIS SLICE</div>
+                <h3>What happens now</h3>
+                <ol class="flow-list">
+                  <li class="done"><span>1</span><div><b>Parse locally</b><small>Canonical messages + source provenance.</small></div></li>
+                  <li><span>2</span><div><b>Resolve identity</b><small>You choose who you are.</small></div></li>
+                  <li><span>3</span><div><b>Add relationship context</b><small>Explicit metadata only.</small></div></li>
+                  <li><span>4</span><div><b>Save project</b><small>Ready for local analysis orchestration.</small></div></li>
+                </ol>
+              </div>
+              <div class="aside-card subtle">
+                <div class="shield">◈</div>
+                <h3>Privacy boundary</h3>
+                <p>There is no cloud endpoint in this alpha slice. The server binds to <code>127.0.0.1</code> only.</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+
+        <section id="view-analysis" class="view" aria-labelledby="page-title">
+          <div class="analysis-layout">
+            <div class="analysis-main">
+              <div class="section-heading analysis-heading">
+                <div>
+                  <div class="kicker">PIPELINE · V0.1 → V0.5</div>
+                  <h2>Run what is real. Stop where it is not.</h2>
+                  <p>V0.2 runs deterministically. V0.3/V0.4 can now use an explicitly configured local Ollama model on loopback only; V0.5 then aggregates real behavioral evidence.</p>
+                </div>
+                <div class="analysis-actions">
+                  <select id="analysis-project" aria-label="Projekt für Analyse auswählen"></select>
+                  <button id="run-analysis" class="primary">Run local analysis</button>
+                </div>
+              </div>
+
+              <div class="local-model-panel">
+                <div class="model-panel-head">
+                  <div>
+                    <div class="kicker">LOCAL MODEL · V0.3 / V0.4</div>
+                    <h3>Semantic runtime</h3>
+                    <p>Ollama is contacted only at a loopback address. No cloud fallback exists in this slice.</p>
+                  </div>
+                  <span id="model-status-pill" class="pill">checking</span>
+                </div>
+                <div class="model-config-grid">
+                  <label class="field">
+                    <span>Ollama address</span>
+                    <input id="model-base-url" type="text" value="http://127.0.0.1:11434" spellcheck="false" />
+                    <small>Non-loopback hosts are rejected by the adapter.</small>
+                  </label>
+                  <label class="field">
+                    <span>Installed model</span>
+                    <select id="model-select"><option value="">Detecting local models…</option></select>
+                    <small id="model-help">Install Ollama and at least one text model locally.</small>
+                  </label>
+                  <div class="model-actions">
+                    <button id="refresh-models" class="secondary">Refresh</button>
+                    <button id="save-model" class="primary">Use this local model</button>
+                  </div>
+                </div>
+                <div id="model-error" class="callout warning hidden"><div><strong>Local model unavailable.</strong><span id="model-error-copy">Ollama was not reachable.</span></div></div>
+              </div>
+
+              <div class="local-model-panel remote-model-panel">
+                <div class="model-panel-head">
+                  <div>
+                    <div class="kicker">REMOTE TEST MODE · V0.3 / V0.4</div>
+                    <h3>Groq remote semantic runtime</h3>
+                    <p>Free-tier development mode. Chat excerpts used by V0.3/V0.4 leave this device and are sent to Groq for inference.</p>
+                  </div>
+                  <span id="remote-status-pill" class="pill">not configured</span>
+                </div>
+                <div class="model-config-grid">
+                  <label class="field">
+                    <span>Groq API key · memory only</span>
+                    <input id="remote-api-key" type="password" autocomplete="off" placeholder="gsk_…" spellcheck="false" />
+                    <small>The key is held in server memory for this app session and is not written to the project store.</small>
+                  </label>
+                  <label class="field">
+                    <span>Remote model</span>
+                    <select id="remote-model-select">
+                      <option value="openai/gpt-oss-120b">GPT-OSS 120B · free-tier quality baseline</option>
+                      <option value="openai/gpt-oss-20b">GPT-OSS 20B · fallback / quota saver</option>
+                    </select>
+                    <small>Uses smaller requests to stay inside the Groq Free Plan 8K TPM envelope; completed V0.3 can be reused when retrying V0.4.</small>
+                  </label>
+                  <label class="field">
+                    <span>Reasoning effort</span>
+                    <select id="remote-reasoning">
+                      <option value="low">Low</option>
+                      <option value="medium" selected>Medium</option>
+                      <option value="high">High</option>
+                    </select>
+                    <small>Medium is the initial quality/latency baseline.</small>
+                  </label>
+                  <div class="model-actions">
+                    <button id="use-local-runtime" class="secondary">Use local mode</button>
+                    <button id="save-remote-model" class="primary">Use remote test mode</button>
+                  </div>
+                </div>
+                <label class="remote-consent">
+                  <input id="remote-consent" type="checkbox" />
+                  <span>I understand that message text/context needed for V0.3/V0.4 will leave this device for this analysis run.</span>
+                </label>
+                <div class="callout warning remote-warning"><div><strong>Remote means remote.</strong><span>Chat excerpts are sent to <code>api.groq.com</code>. This alpha does not send them anywhere else and does not silently fall back to another provider. Groq account/data-retention settings remain the provider boundary.</span></div></div>
+              </div>
+
+              <div class="local-model-panel chatgpt-bridge-panel">
+                <div class="model-panel-head">
+                  <div>
+                    <div class="kicker">CHATGPT BRIDGE · V0.3 / V0.4</div>
+                    <h3>Manual frontier-quality semantic pass</h3>
+                    <p>Export the exact local V0.1/V0.2 evidence bundle, analyze it in this ChatGPT conversation, then import the returned result. V0.5 runs locally after import.</p>
+                  </div>
+                  <span class="pill completed">manual · explicit</span>
+                </div>
+                <div class="bridge-flow">
+                  <div><b>1</b><span>Export V0.2 bundle<small>Contains raw message text + local structure.</small></span></div>
+                  <div><b>2</b><span>Upload here in ChatGPT<small>GPT produces only V0.3/V0.4 evidence.</small></span></div>
+                  <div><b>3</b><span>Import result<small>The app validates references and runs V0.5 locally.</small></span></div>
+                </div>
+                <div class="bridge-actions">
+                  <button id="export-chatgpt-bridge" class="primary">Export V0.2 bundle</button>
+                  <button id="import-chatgpt-bridge" class="secondary">Import ChatGPT result</button>
+                  <input id="chatgpt-bridge-file" class="hidden" type="file" accept="application/json,.json" />
+                </div>
+                <div class="callout warning"><div><strong>The exported bundle contains private message text.</strong><span>Nothing is uploaded automatically. You decide where to send the file. Relationship type, Self-Report and Questionnaire results are intentionally excluded from semantic inference.</span></div></div>
+              </div>
+
+              <div id="analysis-empty" class="analysis-empty">
+                <div class="placeholder-orb">◌</div>
+                <h3>Choose a project with imported chats.</h3>
+                <p>The first run reconstructs turns, sessions, response candidates and interaction episodes from V0.1 data.</p>
+              </div>
+
+              <div id="analysis-workspace" class="hidden">
+                <div class="run-banner">
+                  <div>
+                    <div class="kicker">LATEST RUN</div>
+                    <h3 id="analysis-run-title">Not run yet</h3>
+                    <p id="analysis-run-copy">Start a run to reconstruct interaction structure locally.</p>
+                  </div>
+                  <span id="analysis-run-status" class="pill">not run</span>
+                </div>
+
+                <div id="pipeline-grid" class="pipeline-grid"></div>
+
+                <div class="section-heading compact-heading">
+                  <div><div class="kicker">CHAT-LEVEL STRUCTURE</div><h2>What V0.2 reconstructed</h2></div>
+                </div>
+                <div id="analysis-chat-list" class="analysis-chat-list"></div>
+              </div>
+            </div>
+
+            <aside class="analysis-aside">
+              <div class="aside-card">
+                <div class="shield">◈</div>
+                <h3>Current intelligence boundary</h3>
+                <p><b>V0.1 and V0.2:</b> local deterministic execution.</p>
+                <p><b>V0.3/V0.4:</b> local Ollama by default; an explicit Remote Test Mode may be enabled for development. Test stubs remain prohibited for personal analysis.</p>
+                <p><b>V0.5:</b> deterministic aggregation over the resulting evidence. No trait inference is added.</p>
+              </div>
+              <div class="aside-card subtle">
+                <div class="kicker">WHY THIS MATTERS</div>
+                <h3>No silent fallback</h3>
+                <p>Local mode remains loopback-only. Remote processing only happens after an explicit API-key configuration and consent action in Remote Test Mode.</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section id="view-patterns" class="view" aria-labelledby="page-title">
+          <div class="pattern-shell">
+            <div class="section-heading pattern-heading">
+              <div>
+                <div class="kicker">V0.5 · BEHAVIOR PATTERNS</div>
+                <h2>Patterns, not personality scores.</h2>
+                <p>Every card is an aggregation of explicit lower-layer evidence. The percentage is the V0.5 support rate within eligible evidence — never a Big-Five score or probability that a trait is true.</p>
+              </div>
+              <div class="pattern-actions">
+                <select id="patterns-project" aria-label="Projekt für Pattern Dashboard auswählen"></select>
+                <button id="patterns-refresh" class="secondary">Refresh</button>
+              </div>
+            </div>
+
+            <div id="patterns-empty" class="analysis-empty">
+              <div class="placeholder-orb">∿</div>
+              <h3>No completed V0.5 run yet.</h3>
+              <p>Run the local analysis pipeline first. Pattern cards appear only when real V0.5 output exists.</p>
+              <button class="secondary" data-route-target="analysis">Open analysis</button>
+            </div>
+
+            <div id="patterns-workspace" class="hidden">
+              <div class="pattern-run-strip">
+                <div><span>Source run</span><strong id="patterns-run-id">—</strong></div>
+                <div><span>Pattern records</span><strong id="patterns-record-count">—</strong></div>
+                <div><span>Insufficient</span><strong id="patterns-insufficient-count">—</strong></div>
+                <div class="pattern-legend"><span class="legend-dot support"></span>supporting <span class="legend-dot counter"></span>counterevidence <span class="legend-dot ambiguous"></span>ambiguous</div>
+              </div>
+              <div id="pattern-grid" class="pattern-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <section id="view-evidence" class="view" aria-labelledby="page-title">
+          <div class="evidence-page-head section-heading">
+            <div>
+              <div class="kicker">EVIDENCE EXPLORER</div>
+              <h2>Follow the claim back to the chat.</h2>
+              <p>Pattern → evidence role → social event / opportunity → pragmatic interpretation → turns → original messages.</p>
+            </div>
+            <div class="evidence-selectors">
+              <select id="evidence-project" aria-label="Projekt auswählen"></select>
+              <select id="evidence-pattern" aria-label="Pattern und Scope auswählen"></select>
+            </div>
+          </div>
+
+          <div id="evidence-empty" class="analysis-empty">
+            <div class="placeholder-orb">⌁</div>
+            <h3>Choose a pattern with computed evidence.</h3>
+            <p>The explorer does not invent examples. It opens only evidence records that exist in the latest completed V0.5 run.</p>
+          </div>
+
+          <div id="evidence-workspace" class="evidence-workspace hidden">
+            <aside class="evidence-index-panel">
+              <div id="evidence-pattern-summary" class="evidence-pattern-summary"></div>
+              <div class="evidence-filter-row" role="group" aria-label="Evidence role filter">
+                <button class="evidence-filter active" data-evidence-filter="all">All</button>
+                <button class="evidence-filter" data-evidence-filter="supporting">Support</button>
+                <button class="evidence-filter" data-evidence-filter="counterevidence">Counter</button>
+                <button class="evidence-filter" data-evidence-filter="ambiguous">Ambiguous</button>
+              </div>
+              <div id="evidence-list" class="evidence-list"></div>
+            </aside>
+
+            <section class="evidence-inspector">
+              <div id="evidence-inspector-empty" class="evidence-inspector-empty">
+                <div class="placeholder-orb">↳</div>
+                <h3>Select one evidence item.</h3>
+                <p>You will see exactly why V0.5 classified it and which original messages sit underneath it.</p>
+              </div>
+              <div id="evidence-detail" class="hidden"></div>
+            </section>
+          </div>
+        </section>
+
+        <section id="view-placeholder" class="view placeholder-view">
+          <div class="placeholder-orb">◇</div>
+          <div class="kicker">LOCAL ALPHA ROADMAP</div>
+          <h2 id="placeholder-title">Coming next</h2>
+          <p id="placeholder-copy">This area is part of the product architecture but is not faked in the current alpha.</p>
+          <button class="secondary" data-route-target="import">Continue with import</button>
+        </section>
+      </main>
+    </div>
+
+    <div id="toast" class="toast hidden" role="status"></div>
+    <script type="module" src="/app.js"></script>
+  </body>
+</html>

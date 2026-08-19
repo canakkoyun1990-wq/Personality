@@ -1,0 +1,340 @@
+TAP version 13
+# Subtest: AC-01 instrument and version are distinct
+ok 1 - AC-01 instrument and version are distinct
+  ---
+  duration_ms: 2.243314
+  type: 'test'
+  ...
+# Subtest: AC-02 definition hash is deterministic
+ok 2 - AC-02 definition hash is deterministic
+  ---
+  duration_ms: 0.857474
+  type: 'test'
+  ...
+# Subtest: AC-03 definition hash changes with scoring definition
+ok 3 - AC-03 definition hash changes with scoring definition
+  ---
+  duration_ms: 1.780346
+  type: 'test'
+  ...
+# Subtest: AC-04 item order is explicit and preserved
+ok 4 - AC-04 item order is explicit and preserved
+  ---
+  duration_ms: 0.857965
+  type: 'test'
+  ...
+# Subtest: AC-05 response options are explicit
+ok 5 - AC-05 response options are explicit
+  ---
+  duration_ms: 0.293276
+  type: 'test'
+  ...
+# Subtest: AC-06 response value outside allowed scale is rejected
+ok 6 - AC-06 response value outside allowed scale is rejected
+  ---
+  duration_ms: 8.811425
+  type: 'test'
+  ...
+# Subtest: AC-07 duplicate responses are rejected
+ok 7 - AC-07 duplicate responses are rejected
+  ---
+  duration_ms: 1.18483
+  type: 'test'
+  ...
+# Subtest: AC-08 unknown item responses are retained as issues not silently scored
+ok 8 - AC-08 unknown item responses are retained as issues not silently scored
+  ---
+  duration_ms: 1.199533
+  type: 'test'
+  ...
+# Subtest: AC-09 response provenance is first-class
+ok 9 - AC-09 response provenance is first-class
+  ---
+  duration_ms: 2.403792
+  type: 'test'
+  ...
+# Subtest: AC-10 reverse coding uses response-scale bounds
+ok 10 - AC-10 reverse coding uses response-scale bounds
+  ---
+  duration_ms: 1.114326
+  type: 'test'
+  ...
+# Subtest: AC-11 sum scoring follows declared rules
+ok 11 - AC-11 sum scoring follows declared rules
+  ---
+  duration_ms: 0.543248
+  type: 'test'
+  ...
+# Subtest: AC-12 mean scoring follows declared rules
+ok 12 - AC-12 mean scoring follows declared rules
+  ---
+  duration_ms: 0.569867
+  type: 'test'
+  ...
+# Subtest: AC-13 item weights are explicit
+ok 13 - AC-13 item weights are explicit
+  ---
+  duration_ms: 1.101857
+  type: 'test'
+  ...
+# Subtest: AC-14 scale hierarchy is generic
+ok 14 - AC-14 scale hierarchy is generic
+  ---
+  duration_ms: 0.279235
+  type: 'test'
+  ...
+# Subtest: AC-15 require-complete missing rule abstains for affected scale
+ok 15 - AC-15 require-complete missing rule abstains for affected scale
+  ---
+  duration_ms: 0.582456
+  type: 'test'
+  ...
+# Subtest: AC-16 minimum-answered mean rule scores only when declared
+ok 16 - AC-16 minimum-answered mean rule scores only when declared
+  ---
+  duration_ms: 0.550338
+  type: 'test'
+  ...
+# Subtest: AC-17 no silent imputation
+ok 17 - AC-17 no silent imputation
+  ---
+  duration_ms: 0.899717
+  type: 'test'
+  ...
+# Subtest: AC-18 empty completion status
+ok 18 - AC-18 empty completion status
+  ---
+  duration_ms: 1.160404
+  type: 'test'
+  ...
+# Subtest: AC-19 partial completion status
+ok 19 - AC-19 partial completion status
+  ---
+  duration_ms: 0.586652
+  type: 'test'
+  ...
+# Subtest: AC-20 complete completion status
+ok 20 - AC-20 complete completion status
+  ---
+  duration_ms: 0.583728
+  type: 'test'
+  ...
+# Subtest: AC-21 partial scorability is distinct from completion
+ok 21 - AC-21 partial scorability is distinct from completion
+  ---
+  duration_ms: 0.765818
+  type: 'test'
+  ...
+# Subtest: AC-22 response quality defaults to not assessed
+ok 22 - AC-22 response quality defaults to not assessed
+  ---
+  duration_ms: 0.606912
+  type: 'test'
+  ...
+# Subtest: AC-23 flagged response-quality assessment is preserved
+ok 23 - AC-23 flagged response-quality assessment is preserved
+  ---
+  duration_ms: 0.595435
+  type: 'test'
+  ...
+# Subtest: AC-24 passed declared checks are distinct from universal validity
+ok 24 - AC-24 passed declared checks are distinct from universal validity
+  ---
+  duration_ms: 0.623656
+  type: 'test'
+  ...
+# Subtest: AC-25 no reference set means no normative comparison
+ok 25 - AC-25 no reference set means no normative comparison
+  ---
+  duration_ms: 0.701252
+  type: 'test'
+  ...
+# Subtest: AC-26 compatible reference mean and SD can yield z-score
+ok 26 - AC-26 compatible reference mean and SD can yield z-score
+  ---
+  duration_ms: 1.411538
+  type: 'test'
+  ...
+# Subtest: AC-27 percentile tables are reference-bound
+ok 27 - AC-27 percentile tables are reference-bound
+  ---
+  duration_ms: 0.391782
+  type: 'test'
+  ...
+# Subtest: AC-28 incompatible reference set is not applied
+ok 28 - AC-28 incompatible reference set is not applied
+  ---
+  duration_ms: 0.294488
+  type: 'test'
+  ...
+# Subtest: AC-29 missing reference statistic remains missing
+ok 29 - AC-29 missing reference statistic remains missing
+  ---
+  duration_ms: 0.399353
+  type: 'test'
+  ...
+# Subtest: AC-30 raw/base and transformed item scores remain distinguishable
+ok 30 - AC-30 raw/base and transformed item scores remain distinguishable
+  ---
+  duration_ms: 0.26183
+  type: 'test'
+  ...
+# Subtest: AC-31 reference comparison has provenance edge
+ok 31 - AC-31 reference comparison has provenance edge
+  ---
+  duration_ms: 0.369759
+  type: 'test'
+  ...
+# Subtest: AC-32 public-domain license can explicitly allow commercial use
+ok 32 - AC-32 public-domain license can explicitly allow commercial use
+  ---
+  duration_ms: 0.385192
+  type: 'test'
+  ...
+# Subtest: AC-33 permission-required instrument can block commercial use
+ok 33 - AC-33 permission-required instrument can block commercial use
+  ---
+  duration_ms: 0.566022
+  type: 'test'
+  ...
+# Subtest: AC-34 IPIP reference exposes five independently scored domains
+ok 34 - AC-34 IPIP reference exposes five independently scored domains
+  ---
+  duration_ms: 0.880809
+  type: 'test'
+  ...
+# Subtest: AC-35 IPIP factor labels are preserved rather than silently renamed
+ok 35 - AC-35 IPIP factor labels are preserved rather than silently renamed
+  ---
+  duration_ms: 0.992104
+  type: 'test'
+  ...
+# Subtest: AC-36 IPIP reference reverse-coding key is executable
+ok 36 - AC-36 IPIP reference reverse-coding key is executable
+  ---
+  duration_ms: 3.353123
+  type: 'test'
+  ...
+# Subtest: AC-37 IPIP reference requires complete data per scale
+ok 37 - AC-37 IPIP reference requires complete data per scale
+  ---
+  duration_ms: 2.144347
+  type: 'test'
+  ...
+# Subtest: AC-38 independent measurement role is first-class
+ok 38 - AC-38 independent measurement role is first-class
+  ---
+  duration_ms: 0.263782
+  type: 'test'
+  ...
+# Subtest: AC-39 independent measurement cannot masquerade as research split
+ok 39 - AC-39 independent measurement cannot masquerade as research split
+  ---
+  duration_ms: 0.110825
+  type: 'test'
+  ...
+# Subtest: AC-40 calibration/training target requires study provenance
+ok 40 - AC-40 calibration/training target requires study provenance
+  ---
+  duration_ms: 0.110585
+  type: 'test'
+  ...
+# Subtest: AC-41 calibration role permits train/tune but not holdout split
+ok 41 - AC-41 calibration role permits train/tune but not holdout split
+  ---
+  duration_ms: 0.097335
+  type: 'test'
+  ...
+# Subtest: AC-42 held-out validation requires study provenance
+ok 42 - AC-42 held-out validation requires study provenance
+  ---
+  duration_ms: 0.063855
+  type: 'test'
+  ...
+# Subtest: AC-43 held-out role permits only validation/test/holdout splits
+ok 43 - AC-43 held-out role permits only validation/test/holdout splits
+  ---
+  duration_ms: 0.115162
+  type: 'test'
+  ...
+# Subtest: AC-44 training target cannot later be independent held-out criterion for same model generation
+ok 44 - AC-44 training target cannot later be independent held-out criterion for same model generation
+  ---
+  duration_ms: 0.303021
+  type: 'test'
+  ...
+# Subtest: AC-45 role can be held out for a distinct unexposed model generation
+ok 45 - AC-45 role can be held out for a distinct unexposed model generation
+  ---
+  duration_ms: 0.123383
+  type: 'test'
+  ...
+# Subtest: AC-46 cohort and model exposure are retained explicitly
+ok 46 - AC-46 cohort and model exposure are retained explicitly
+  ---
+  duration_ms: 0.199596
+  type: 'test'
+  ...
+# Subtest: AC-47 questionnaire results remain independent instrument scores
+ok 47 - AC-47 questionnaire results remain independent instrument scores
+  ---
+  duration_ms: 0.293045
+  type: 'test'
+  ...
+# Subtest: INV-01 identical input yields identical result and scoring IDs
+ok 48 - INV-01 identical input yields identical result and scoring IDs
+  ---
+  duration_ms: 11.112625
+  type: 'test'
+  ...
+# Subtest: INV-02 scoring does not mutate administration
+ok 49 - INV-02 scoring does not mutate administration
+  ---
+  duration_ms: 0.803734
+  type: 'test'
+  ...
+# Subtest: INV-03 registered instrument is isolated from later source mutation
+ok 50 - INV-03 registered instrument is isolated from later source mutation
+  ---
+  duration_ms: 0.637087
+  type: 'test'
+  ...
+# Subtest: INV-04 psychometrics package has no dependency on communication-analysis packages
+ok 51 - INV-04 psychometrics package has no dependency on communication-analysis packages
+  ---
+  duration_ms: 0.55522
+  type: 'test'
+  ...
+# Subtest: INV-05 V0.6 source contains no network imports
+ok 52 - INV-05 V0.6 source contains no network imports
+  ---
+  duration_ms: 0.863563
+  type: 'test'
+  ...
+# Subtest: INV-06 every item-score provenance edge targets an existing response
+ok 53 - INV-06 every item-score provenance edge targets an existing response
+  ---
+  duration_ms: 1.228605
+  type: 'test'
+  ...
+# Subtest: INV-07 every scale itemScoreId exists in result itemScores
+ok 54 - INV-07 every scale itemScoreId exists in result itemScores
+  ---
+  duration_ms: 0.451561
+  type: 'test'
+  ...
+# Subtest: INV-08 role assignment does not mutate existing use ledger
+ok 55 - INV-08 role assignment does not mutate existing use ledger
+  ---
+  duration_ms: 0.5313
+  type: 'test'
+  ...
+1..55
+# tests 55
+# suites 0
+# pass 55
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 153.429393

@@ -1,0 +1,4 @@
+* text=auto
+
+# Parser fixtures intentionally test exact bytes, BOMs, LF/CRLF and mixed line endings.
+tests/synthetic-fixtures/*.txt -text

@@ -1,0 +1,208 @@
+# V0.3 Standalone Regression Reference Re-run during V0.5 consolidation
+# Runtime: v22.16.0 / Version 5.8.3
+# Source: /mnt/data/v03ref/v0.3-implementation
+
+
+> longitudinal-behavioral-modeling-v0.3-slice@0.3.0 test
+> npm run build && node --test tests/*.test.mjs
+
+
+> longitudinal-behavioral-modeling-v0.3-slice@0.3.0 build
+> tsc -p tsconfig.json
+
+TAP version 13
+# Subtest: AC-01 multi-act
+ok 1 - AC-01 multi-act
+  ---
+  duration_ms: 3.731869
+  type: 'test'
+  ...
+# Subtest: AC-02 span-level acts
+ok 2 - AC-02 span-level acts
+  ---
+  duration_ms: 0.63503
+  type: 'test'
+  ...
+# Subtest: AC-03 Unicode-safe spans
+ok 3 - AC-03 Unicode-safe spans
+  ---
+  duration_ms: 0.502865
+  type: 'test'
+  ...
+# Subtest: AC-04 literal baseline
+ok 4 - AC-04 literal baseline
+  ---
+  duration_ms: 0.468344
+  type: 'test'
+  ...
+# Subtest: AC-05 sarcasm candidate without fake probability
+ok 5 - AC-05 sarcasm candidate without fake probability
+  ---
+  duration_ms: 0.975666
+  type: 'test'
+  ...
+# Subtest: AC-06 ambiguous non-literal candidates
+ok 6 - AC-06 ambiguous non-literal candidates
+  ---
+  duration_ms: 0.376258
+  type: 'test'
+  ...
+# Subtest: AC-07 seriousness/playfulness values
+ok 7 - AC-07 seriousness/playfulness values
+  ---
+  duration_ms: 0.541953
+  type: 'test'
+  ...
+# Subtest: AC-08 direct vs indirect
+ok 8 - AC-08 direct vs indirect
+  ---
+  duration_ms: 0.755579
+  type: 'test'
+  ...
+# Subtest: AC-09 mitigation and intensification independent of act
+ok 9 - AC-09 mitigation and intensification independent of act
+  ---
+  duration_ms: 0.663994
+  type: 'test'
+  ...
+# Subtest: AC-10 dyadic addressee
+ok 10 - AC-10 dyadic addressee
+  ---
+  duration_ms: 0.606689
+  type: 'test'
+  ...
+# Subtest: AC-11 ambiguous group addressee
+ok 11 - AC-11 ambiguous group addressee
+  ---
+  duration_ms: 0.343699
+  type: 'test'
+  ...
+# Subtest: AC-12 multi-target group
+ok 12 - AC-12 multi-target group
+  ---
+  duration_ms: 0.261898
+  type: 'test'
+  ...
+# Subtest: AC-13 response function answers
+ok 13 - AC-13 response function answers
+  ---
+  duration_ms: 0.318662
+  type: 'test'
+  ...
+# Subtest: AC-14 earlier non-adjacent response target
+ok 14 - AC-14 earlier non-adjacent response target
+  ---
+  duration_ms: 0.847085
+  type: 'test'
+  ...
+# Subtest: AC-15 no response fabrication
+ok 15 - AC-15 no response fabrication
+  ---
+  duration_ms: 0.185895
+  type: 'test'
+  ...
+# Subtest: AC-16 prospective no future leakage
+ok 16 - AC-16 prospective no future leakage
+  ---
+  duration_ms: 0.253215
+  type: 'test'
+  ...
+# Subtest: AC-17 retrospective following context
+ok 17 - AC-17 retrospective following context
+  ---
+  duration_ms: 0.258493
+  type: 'test'
+  ...
+# Subtest: AC-18 prospective and retrospective coexist
+ok 18 - AC-18 prospective and retrospective coexist
+  ---
+  duration_ms: 0.240536
+  type: 'test'
+  ...
+# Subtest: AC-19 uncalibrated model support
+ok 19 - AC-19 uncalibrated model support
+  ---
+  duration_ms: 0.225895
+  type: 'test'
+  ...
+# Subtest: AC-20 cloud default off
+ok 20 - AC-20 cloud default off
+  ---
+  duration_ms: 0.443106
+  type: 'test'
+  ...
+# Subtest: AC-21 no self-report/questionnaire leakage
+ok 21 - AC-21 no self-report/questionnaire leakage
+  ---
+  duration_ms: 0.198935
+  type: 'test'
+  ...
+# Subtest: AC-22 relationship label blindness
+ok 22 - AC-22 relationship label blindness
+  ---
+  duration_ms: 0.18929
+  type: 'test'
+  ...
+# Subtest: AC-23 invalid model labels and spans rejected
+ok 23 - AC-23 invalid model labels and spans rejected
+  ---
+  duration_ms: 0.299684
+  type: 'test'
+  ...
+# Subtest: AC-24 social-event neutrality
+ok 24 - AC-24 social-event neutrality
+  ---
+  duration_ms: 0.245593
+  type: 'test'
+  ...
+# Subtest: AC-25 behavioral neutrality
+ok 25 - AC-25 behavioral neutrality
+  ---
+  duration_ms: 0.225985
+  type: 'test'
+  ...
+# Subtest: AC-26 correction overlay preserves automatic annotation
+ok 26 - AC-26 correction overlay preserves automatic annotation
+  ---
+  duration_ms: 0.132166
+  type: 'test'
+  ...
+# Subtest: AC-27 blind-first validation flag
+ok 27 - AC-27 blind-first validation flag
+  ---
+  duration_ms: 0.10076
+  type: 'test'
+  ...
+# Subtest: AC-28 human disagreement preserved
+ok 28 - AC-28 human disagreement preserved
+  ---
+  duration_ms: 0.14135
+  type: 'test'
+  ...
+# Subtest: AC-29 evidence path to turn/message/context
+ok 29 - AC-29 evidence path to turn/message/context
+  ---
+  duration_ms: 0.312503
+  type: 'test'
+  ...
+# Subtest: AC-30 no content leakage in issues/log-equivalent records
+ok 30 - AC-30 no content leakage in issues/log-equivalent records
+  ---
+  duration_ms: 0.395626
+  type: 'test'
+  ...
+# Subtest: evaluation harness supports multi-label set F1
+ok 31 - evaluation harness supports multi-label set F1
+  ---
+  duration_ms: 0.178525
+  type: 'test'
+  ...
+1..31
+# tests 31
+# suites 0
+# pass 31
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 82.604236

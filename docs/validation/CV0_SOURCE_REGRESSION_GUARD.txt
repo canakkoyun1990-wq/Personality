@@ -1,0 +1,9 @@
+packages/core-schema: UNCHANGED
+packages/whatsapp-parser: UNCHANGED
+packages/interaction-structure: UNCHANGED
+packages/pragmatic-engine: UNCHANGED
+packages/semantic-behavior-engine: UNCHANGED
+packages/model-adapters: UNCHANGED
+packages/pattern-engine: UNCHANGED
+packages/self-report: UNCHANGED
+packages/integration-engine: UNCHANGED

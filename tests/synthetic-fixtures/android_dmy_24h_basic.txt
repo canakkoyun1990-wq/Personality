@@ -1,0 +1,3 @@
+17.08.26, 13:45 - Alice: Hallo
+17.08.26, 13:46 - Bob: Hi
+17.08.26, 13:47 - Messages and calls are end-to-end encrypted.

@@ -1,0 +1,322 @@
+TAP version 13
+# Subtest: AC-01 Opportunity denominator
+ok 1 - AC-01 Opportunity denominator
+  ---
+  duration_ms: 17.094464
+  type: 'test'
+  ...
+# Subtest: AC-02 Uncertain opportunity exclusion
+ok 2 - AC-02 Uncertain opportunity exclusion
+  ---
+  duration_ms: 1.442844
+  type: 'test'
+  ...
+# Subtest: AC-03 Absent opportunity exclusion
+ok 3 - AC-03 Absent opportunity exclusion
+  ---
+  duration_ms: 1.563894
+  type: 'test'
+  ...
+# Subtest: AC-04 Evidence of absence
+ok 4 - AC-04 Evidence of absence
+  ---
+  duration_ms: 1.403436
+  type: 'test'
+  ...
+# Subtest: AC-05 Absence of evidence guard
+ok 5 - AC-05 Absence of evidence guard
+  ---
+  duration_ms: 0.819528
+  type: 'test'
+  ...
+# Subtest: AC-06 Supporting evidence provenance
+ok 6 - AC-06 Supporting evidence provenance
+  ---
+  duration_ms: 1.098542
+  type: 'test'
+  ...
+# Subtest: AC-07 Counterevidence provenance
+ok 7 - AC-07 Counterevidence provenance
+  ---
+  duration_ms: 2.123956
+  type: 'test'
+  ...
+# Subtest: AC-08 Ambiguous evidence preserved
+ok 8 - AC-08 Ambiguous evidence preserved
+  ---
+  duration_ms: 0.823604
+  type: 'test'
+  ...
+# Subtest: AC-09 Responsivity
+ok 9 - AC-09 Responsivity
+  ---
+  duration_ms: 1.650773
+  type: 'test'
+  ...
+# Subtest: AC-10 Reciprocity directionality
+ok 10 - AC-10 Reciprocity directionality
+  ---
+  duration_ms: 2.064848
+  type: 'test'
+  ...
+# Subtest: AC-11 Reciprocity sufficiency
+ok 11 - AC-11 Reciprocity sufficiency
+  ---
+  duration_ms: 0.73337
+  type: 'test'
+  ...
+# Subtest: AC-12 Conversation initiation
+ok 12 - AC-12 Conversation initiation
+  ---
+  duration_ms: 2.0462
+  type: 'test'
+  ...
+# Subtest: AC-13 Session threshold provenance
+ok 13 - AC-13 Session threshold provenance
+  ---
+  duration_ms: 0.746159
+  type: 'test'
+  ...
+# Subtest: AC-14 Repair initiation
+ok 14 - AC-14 Repair initiation
+  ---
+  duration_ms: 0.76071
+  type: 'test'
+  ...
+# Subtest: AC-15 Conflict avoidance support
+ok 15 - AC-15 Conflict avoidance support
+  ---
+  duration_ms: 0.691638
+  type: 'test'
+  ...
+# Subtest: AC-16 Conflict avoidance counterevidence
+ok 16 - AC-16 Conflict avoidance counterevidence
+  ---
+  duration_ms: 0.726931
+  type: 'test'
+  ...
+# Subtest: AC-17 Softened disagreement ambiguity
+ok 17 - AC-17 Softened disagreement ambiguity
+  ---
+  duration_ms: 0.808982
+  type: 'test'
+  ...
+# Subtest: AC-18 Reassurance scope
+ok 18 - AC-18 Reassurance scope
+  ---
+  duration_ms: 1.272591
+  type: 'test'
+  ...
+# Subtest: AC-19 Disclosure
+ok 19 - AC-19 Disclosure
+  ---
+  duration_ms: 0.669414
+  type: 'test'
+  ...
+# Subtest: AC-20 Directness lower-layer requirement
+ok 20 - AC-20 Directness lower-layer requirement
+  ---
+  duration_ms: 0.506833
+  type: 'test'
+  ...
+# Subtest: AC-21 Boundary setting
+ok 21 - AC-21 Boundary setting
+  ---
+  duration_ms: 0.731907
+  type: 'test'
+  ...
+# Subtest: AC-22 Withdrawal conservatism
+ok 22 - AC-22 Withdrawal conservatism
+  ---
+  duration_ms: 0.713991
+  type: 'test'
+  ...
+# Subtest: AC-23 Distributional output
+ok 23 - AC-23 Distributional output
+  ---
+  duration_ms: 1.142468
+  type: 'test'
+  ...
+# Subtest: AC-24 Context stratification
+ok 24 - AC-24 Context stratification
+  ---
+  duration_ms: 1.409465
+  type: 'test'
+  ...
+# Subtest: AC-25 Dyad stratification
+ok 25 - AC-25 Dyad stratification
+  ---
+  duration_ms: 1.793456
+  type: 'test'
+  ...
+# Subtest: AC-26 Explicit identity
+ok 26 - AC-26 Explicit identity
+  ---
+  duration_ms: 1.448984
+  type: 'test'
+  ...
+# Subtest: AC-27 No identity guessing
+ok 27 - AC-27 No identity guessing
+  ---
+  duration_ms: 1.426781
+  type: 'test'
+  ...
+# Subtest: AC-28 Focal-general minimum
+ok 28 - AC-28 Focal-general minimum
+  ---
+  duration_ms: 0.736715
+  type: 'test'
+  ...
+# Subtest: AC-29 Focal-general distribution
+ok 29 - AC-29 Focal-general distribution
+  ---
+  duration_ms: 1.414522
+  type: 'test'
+  ...
+# Subtest: AC-30 Dyad deviation
+ok 30 - AC-30 Dyad deviation
+  ---
+  duration_ms: 2.040101
+  type: 'test'
+  ...
+# Subtest: AC-31 No causal partner effect
+ok 31 - AC-31 No causal partner effect
+  ---
+  duration_ms: 0.82765
+  type: 'test'
+  ...
+# Subtest: AC-32 Relationship-type aggregation only
+ok 32 - AC-32 Relationship-type aggregation only
+  ---
+  duration_ms: 1.5611
+  type: 'test'
+  ...
+# Subtest: AC-33 Relationship-type minimum
+ok 33 - AC-33 Relationship-type minimum
+  ---
+  duration_ms: 1.418799
+  type: 'test'
+  ...
+# Subtest: AC-34 Temporal bins
+ok 34 - AC-34 Temporal bins
+  ---
+  duration_ms: 0.923382
+  type: 'test'
+  ...
+# Subtest: AC-35 Sparse temporal abstention
+ok 35 - AC-35 Sparse temporal abstention
+  ---
+  duration_ms: 0.616046
+  type: 'test'
+  ...
+# Subtest: AC-36 Stability
+ok 36 - AC-36 Stability
+  ---
+  duration_ms: 0.546292
+  type: 'test'
+  ...
+# Subtest: AC-37 Change
+ok 37 - AC-37 Change
+  ---
+  duration_ms: 0.570618
+  type: 'test'
+  ...
+# Subtest: AC-38 Mixed time course
+ok 38 - AC-38 Mixed time course
+  ---
+  duration_ms: 0.872106
+  type: 'test'
+  ...
+# Subtest: AC-39 Evidence sufficiency
+ok 39 - AC-39 Evidence sufficiency
+  ---
+  duration_ms: 0.433795
+  type: 'test'
+  ...
+# Subtest: AC-40 Scope propagation
+ok 40 - AC-40 Scope propagation
+  ---
+  duration_ms: 0.428537
+  type: 'test'
+  ...
+# Subtest: AC-41 Observability guard
+ok 41 - AC-41 Observability guard
+  ---
+  duration_ms: 0.468155
+  type: 'test'
+  ...
+# Subtest: AC-42 Alternative hypotheses
+ok 42 - AC-42 Alternative hypotheses
+  ---
+  duration_ms: 0.318293
+  type: 'test'
+  ...
+# Subtest: AC-43 No trait output
+ok 43 - AC-43 No trait output
+  ---
+  duration_ms: 0.455216
+  type: 'test'
+  ...
+# Subtest: AC-44 Determinism
+ok 44 - AC-44 Determinism
+  ---
+  duration_ms: 1.380942
+  type: 'test'
+  ...
+# Subtest: AC-45 Lower-layer immutability
+ok 45 - AC-45 Lower-layer immutability
+  ---
+  duration_ms: 0.541685
+  type: 'test'
+  ...
+# Subtest: Directness positive bridge
+ok 46 - Directness positive bridge
+  ---
+  duration_ms: 0.650857
+  type: 'test'
+  ...
+# Subtest: Support request outside reassurance opportunity does not count
+ok 47 - Support request outside reassurance opportunity does not count
+  ---
+  duration_ms: 0.311343
+  type: 'test'
+  ...
+# Subtest: Invariant: evidence role IDs are disjoint inside a pattern
+ok 48 - Invariant: evidence role IDs are disjoint inside a pattern
+  ---
+  duration_ms: 16.714579
+  type: 'test'
+  ...
+# Subtest: Invariant: rates use only supporting + counterevidence
+ok 49 - Invariant: rates use only supporting + counterevidence
+  ---
+  duration_ms: 2.2875
+  type: 'test'
+  ...
+# Subtest: Invariant: relationship metadata cannot claim lower inference use
+ok 50 - Invariant: relationship metadata cannot claim lower inference use
+  ---
+  duration_ms: 0.569436
+  type: 'test'
+  ...
+# Subtest: Invariant: cross-layer conversation mismatch is rejected
+ok 51 - Invariant: cross-layer conversation mismatch is rejected
+  ---
+  duration_ms: 0.253146
+  type: 'test'
+  ...
+# Subtest: Invariant: empty conversation patterns keep unique scope-bound IDs
+ok 52 - Invariant: empty conversation patterns keep unique scope-bound IDs
+  ---
+  duration_ms: 2.021364
+  type: 'test'
+  ...
+1..52
+# tests 52
+# suites 0
+# pass 52
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 157.903708

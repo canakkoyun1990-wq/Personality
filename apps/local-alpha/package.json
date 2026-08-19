@@ -1,0 +1,25 @@
+{
+  "name": "@pbm/local-alpha",
+  "version": "1.0.0-alpha.4.2.6.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --check src/server.mjs && node --check src/storage.mjs && node --check src/import-service.mjs && node --check src/model-service.mjs && node --check src/groq-remote-adapter.mjs && node --check src/analysis-service.mjs && node --check src/chatgpt-bridge-service.mjs && node --check src/insight-service.mjs && node --check src/public/app.js",
+    "typecheck": "node --check src/server.mjs && node --check src/storage.mjs && node --check src/import-service.mjs && node --check src/model-service.mjs && node --check src/groq-remote-adapter.mjs && node --check src/analysis-service.mjs && node --check src/chatgpt-bridge-service.mjs && node --check src/insight-service.mjs && node --check src/public/app.js",
+    "test": "node --test test/*.test.mjs",
+    "test:run": "node --test test/*.test.mjs",
+    "start": "node src/server.mjs --open",
+    "start:no-open": "node src/server.mjs"
+  },
+  "dependencies": {
+    "@pbm/whatsapp-parser": "workspace:*",
+    "@pbm/interaction-structure": "workspace:*",
+    "@pbm/pragmatic-engine": "workspace:*",
+    "@pbm/semantic-behavior-engine": "workspace:*",
+    "@pbm/pattern-engine": "workspace:*",
+    "@pbm/ollama-local-adapter": "workspace:*"
+  },
+  "engines": {
+    "node": ">=24 <25"
+  }
+}
